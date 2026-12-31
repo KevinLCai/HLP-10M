@@ -1,0 +1,76 @@
+{
+  "tvl": 140059904.065118,
+  "month_max_drawdown": -0.006650510685439648,
+  "stitched_max_drawdown": -0.05932267551141357,
+  "stitched_max_drawdown_time": "2023-11-15 23:45:00.143000+00:00",
+  "worst_month_sample_time": "2026-12-04 23:10:01.093000+00:00",
+  "worst_month_sample_pnl": -1044334.068036,
+  "worst_month_sample_return": -0.0066505106854396305,
+  "live_net_delta": 19662.684026999865,
+  "ab_abs_max": 90820.13139200001,
+  "ab_last": 19036.364856999484,
+  "liquidator_peaks": [
+    {
+      "name": "HLP Liquidator",
+      "abs_max": 11277.5166,
+      "abs_max_time": "2026-12-04 22:48:04 UTC",
+      "window_start": "2026-12-04 22:47:45 UTC",
+      "window_end": "2026-12-16 17:42:50 UTC",
+      "mismatch_notional": 6288.32484
+    },
+    {
+      "name": "HLP Liquidator 4",
+      "abs_max": 129169.51548300001,
+      "abs_max_time": "2026-12-04 22:49:02 UTC",
+      "window_start": "2026-12-04 22:48:57 UTC",
+      "window_end": "2026-12-16 00:00:23 UTC",
+      "mismatch_notional": 1881.8310290000002
+    },
+    {
+      "name": "HLP Liquidator 3",
+      "abs_max": 4820766.990324,
+      "abs_max_time": "2026-12-04 22:47:39 UTC",
+      "window_start": "2026-12-04 22:47:08 UTC",
+      "window_end": "2026-12-07 07:10:30 UTC",
+      "mismatch_notional": 12159.611333
+    },
+    {
+      "name": "HLP Liquidator 2",
+      "abs_max": 22758450.030244,
+      "abs_max_time": "2026-12-20 14:00:27 UTC",
+      "window_start": "2026-11-29 13:23:13 UTC",
+      "window_end": "2026-12-26 03:56:38 UTC",
+      "mismatch_notional": 824.8074999999999
+    }
+  ],
+  "dec4_liquidator_fills": [
+    {
+      "name": "HLP Liquidator",
+      "fills": 24,
+      "liquidation_fills": 2,
+      "closed_pnl": 462.65848,
+      "liquidation_closed_pnl": 0.0
+    },
+    {
+      "name": "HLP Liquidator 4",
+      "fills": 262,
+      "liquidation_fills": 73,
+      "closed_pnl": 129.63677599999988,
+      "liquidation_closed_pnl": 0.0
+    },
+    {
+      "name": "HLP Liquidator 3",
+      "fills": 7645,
+      "liquidation_fills": 70,
+      "closed_pnl": -897146.4628199987,
+      "liquidation_closed_pnl": 0.0
+    },
+    {
+      "name": "HLP Liquidator 2",
+      "fills": 3593,
+      "liquidation_fills": 163,
+      "closed_pnl": 554114.2455469996,
+      "liquidation_closed_pnl": 83.14064099999997
+    }
+  ]
+}

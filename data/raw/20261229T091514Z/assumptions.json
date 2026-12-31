@@ -1,0 +1,54 @@
+{
+  "pulled_at_utc": "2026-12-29T09:32:33Z",
+  "source": "docs+assumptions",
+  "request": {
+    "note": "labelled constants, not API measurements"
+  },
+  "response": {
+    "hlp_lockup_days": {
+      "value": 4,
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/vaults/protocol-vaults",
+      "note": "HLP deposit lock-up is 4 days after the most recent deposit."
+    },
+    "withdraw3_fee_usdc": {
+      "value": 1,
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/exchange-endpoint",
+      "note": "Official exchange docs: withdraw3 has a $1 fee at the time of writing, about 5 minutes. Legacy bridge is deprecated in favour of CCTP."
+    },
+    "legacy_bridge_deposit_min_usdc": {
+      "value": 5,
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/usdc",
+      "note": "Legacy bridge deposit minimum is 5 USDC; smaller deposits are lost. Docs do not list a protocol deposit fee."
+    },
+    "cctp_preferred": {
+      "value": true,
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/usdc",
+      "note": "Official USDC page says CCTP is preferred. It does not state a CCTP fee on that page, so no CCTP fee is used as a measured cost."
+    },
+    "hl_perp_base_taker": {
+      "value": 0.00045,
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+      "note": "Base perps taker fee, tier 0, no staking discount. Used only for the carry-cost comparison."
+    },
+    "hl_spot_base_taker": {
+      "value": 0.0007,
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+      "note": "Base spot taker fee, tier 0, no staking discount."
+    },
+    "binance_usdm_taker": {
+      "value": 0.0005,
+      "source": "assumption",
+      "note": "ASSUMPTION: Binance USD-M taker 0.05% (VIP0 published schedule). Not pulled from a Binance fee API in this repo."
+    },
+    "binance_spot_taker": {
+      "value": 0.001,
+      "source": "assumption",
+      "note": "ASSUMPTION: Binance spot taker 0.10% (VIP0 published schedule). Not pulled from a Binance fee API in this repo."
+    },
+    "followers_cap": {
+      "value": 100,
+      "source": "observed in vaultDetails response; official docs do not state a cap",
+      "note": "Parent vaultDetails returned 100 followers. Treat concentration as covering the largest listed depositors only."
+    }
+  }
+}

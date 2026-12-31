@@ -1,0 +1,50 @@
+{
+  "pulled_at_utc": "2026-12-30T08:50:46Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "clearinghouseState",
+    "user": "0x265eac78fb57495674227c93065d67abe6f97f70"
+  },
+  "response": {
+    "marginSummary": {
+      "accountValue": "41831.153934",
+      "totalNtlPos": "324585.0",
+      "totalRawUsd": "-282753.846066",
+      "totalMarginUsed": "46369.285714"
+    },
+    "crossMarginSummary": {
+      "accountValue": "41831.153934",
+      "totalNtlPos": "324585.0",
+      "totalRawUsd": "-282753.846066",
+      "totalMarginUsed": "46369.285714"
+    },
+    "crossMaintenanceMarginUsed": "16229.25",
+    "withdrawable": "0.0",
+    "assetPositions": [
+      {
+        "type": "oneWay",
+        "position": {
+          "coin": "HYPE",
+          "szi": "5000.0",
+          "leverage": {
+            "type": "cross",
+            "value": 7
+          },
+          "entryPx": "64.8393",
+          "positionValue": "324585.0",
+          "unrealizedPnl": "388.43192",
+          "returnOnEquity": "0.0083869594",
+          "liquidationPx": null,
+          "marginUsed": "46369.285714",
+          "maxLeverage": 10,
+          "cumFunding": {
+            "allTime": "876.79244",
+            "sinceOpen": "24.744051",
+            "sinceChange": "18.693418"
+          }
+        }
+      }
+    ],
+    "time": 1798620646808
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "pulled_at_utc": "2026-12-29T09:32:29Z",
+  "source": "https://fapi.binance.com/fapi/v1/premiumIndex?symbol=ETHUSDT",
+  "request": {
+    "method": "GET",
+    "url": "https://fapi.binance.com/fapi/v1/premiumIndex?symbol=ETHUSDT"
+  },
+  "response": {
+    "symbol": "ETHUSDT",
+    "markPrice": "1562.27567442",
+    "indexPrice": "1562.82162791",
+    "estimatedSettlePrice": "1562.18860916",
+    "lastFundingRate": "0.00008533",
+    "interestRate": "0.00010000",
+    "nextFundingTime": 1798560000000,
+    "time": 1798536749000
+  }
+}

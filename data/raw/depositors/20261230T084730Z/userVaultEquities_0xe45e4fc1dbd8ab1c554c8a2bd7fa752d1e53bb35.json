@@ -1,0 +1,95 @@
+{
+  "pulled_at_utc": "2026-12-30T08:49:47Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "userVaultEquities",
+    "user": "0xe45e4fc1dbd8ab1c554c8a2bd7fa752d1e53bb35"
+  },
+  "response": [
+    {
+      "vaultAddress": "0x026a2e082a03200a00a97974b7bf7753ce33540f",
+      "equity": "9239.765477",
+      "lockedUntilTimestamp": 1761950627457
+    },
+    {
+      "vaultAddress": "0x164e90af0d04112d15894e051b722e0d9d3f233e",
+      "equity": "0.000001",
+      "lockedUntilTimestamp": 1719281794319
+    },
+    {
+      "vaultAddress": "0x16f5374914afee383741313541097ff597650206",
+      "equity": "0.000002",
+      "lockedUntilTimestamp": 1719281750427
+    },
+    {
+      "vaultAddress": "0x1e37a337ed460039d1b15bd3bc489de789768d5e",
+      "equity": "10281.414257",
+      "lockedUntilTimestamp": 1761950287244
+    },
+    {
+      "vaultAddress": "0x3b4f22366857da94f9346f88eac84718c8a8d48d",
+      "equity": "2021.536172",
+      "lockedUntilTimestamp": 1772482181058
+    },
+    {
+      "vaultAddress": "0x4dec0a851849056e259128464ef28ce78afa27f6",
+      "equity": "33247.547996",
+      "lockedUntilTimestamp": 1761950597769
+    },
+    {
+      "vaultAddress": "0x61b1cf5c2d7c4bf6d5db14f36651b2242e7cba0a",
+      "equity": "0.000004",
+      "lockedUntilTimestamp": 1771880571064
+    },
+    {
+      "vaultAddress": "0x66d7a3b4d04778acab5c7c675d5be3b30c968f9e",
+      "equity": "0.000001",
+      "lockedUntilTimestamp": 1731786474334
+    },
+    {
+      "vaultAddress": "0x82eba5dc675279cb5967952f0c4b5184505eb17c",
+      "equity": "91863.990339",
+      "lockedUntilTimestamp": 1763642625486
+    },
+    {
+      "vaultAddress": "0x8e121a1ff8a3c8f5af0f695649bf82a54ed6acc2",
+      "equity": "0.000001",
+      "lockedUntilTimestamp": 1715031607379
+    },
+    {
+      "vaultAddress": "0x9114a5161f18739ced233190861ea275c8b3a99b",
+      "equity": "9537.46124",
+      "lockedUntilTimestamp": 1761950499257
+    },
+    {
+      "vaultAddress": "0xb44f54c16ef229a459c26e9dc2d00f80936f66c5",
+      "equity": "0.000001",
+      "lockedUntilTimestamp": 1714390408142
+    },
+    {
+      "vaultAddress": "0xb7e7d0fdeff5473ed6ef8d3a762d096a040dbb18",
+      "equity": "20274.904982",
+      "lockedUntilTimestamp": 1761950789463
+    },
+    {
+      "vaultAddress": "0xd57c9295947b5a616a3933344ef03a1ad67318ea",
+      "equity": "4142.104838",
+      "lockedUntilTimestamp": 1761950758808
+    },
+    {
+      "vaultAddress": "0xd6e56265890b76413d1d527eb9b75e334c0c5b42",
+      "equity": "10450.01377",
+      "lockedUntilTimestamp": 1772482026628
+    },
+    {
+      "vaultAddress": "0xda51323fe9800c8365646ad5c7ade0dd17fdc167",
+      "equity": "13761.696272",
+      "lockedUntilTimestamp": 1771880486477
+    },
+    {
+      "vaultAddress": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+      "equity": "1398272.9868010001",
+      "lockedUntilTimestamp": 1762210379194
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "pulled_at_utc": "2026-12-30T08:50:31Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "spotClearinghouseState",
+    "user": "0xe45e4fc1dbd8ab1c554c8a2bd7fa752d1e53bb35"
+  },
+  "response": {
+    "balances": [
+      {
+        "coin": "USDC",
+        "token": 0,
+        "total": "13.54664946",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      },
+      {
+        "coin": "PURR",
+        "token": 1,
+        "total": "9744.72348",
+        "hold": "0.0",
+        "entryNtl": "1818.46603"
+      },
+      {
+        "coin": "HFUN",
+        "token": 2,
+        "total": "1.86883656",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      },
+      {
+        "coin": "JEFF",
+        "token": 5,
+        "total": "3.12543",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      },
+      {
+        "coin": "POINTS",
+        "token": 9,
+        "total": "250.17929",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      },
+      {
+        "coin": "MEOW",
+        "token": 61,
+        "total": "358.01734",
+        "hold": "0.0",
+        "entryNtl": "0.02062179"
+      },
+      {
+        "coin": "PEAR",
+        "token": 71,
+        "total": "618.108229",
+        "hold": "0.0",
+        "entryNtl": "0.06181082"
+      },
+      {
+        "coin": "NEIRO",
+        "token": 78,
+        "total": "481.881644",
+        "hold": "0.0",
+        "entryNtl": "0.04876642"
+      },
+      {
+        "coin": "BERA",
+        "token": 80,
+        "total": "23.34883",
+        "hold": "0.0",
+        "entryNtl": "0.02305696"
+      },
+      {
+        "coin": "WOW",
+        "token": 98,
+        "total": "17.26106",
+        "hold": "0.0",
+        "entryNtl": "0.0017261"
+      },
+      {
+        "coin": "VAULT",
+        "token": 106,
+        "total": "1.73088841",
+        "hold": "0.0",
+        "entryNtl": "0.00173088"
+      },
+      {
+        "coin": "UP",
+        "token": 115,
+        "total": "12.2475246",
+        "hold": "0.0",
+        "entryNtl": "0.01224752"
+      },
+      {
+        "coin": "YEETI",
+        "token": 128,
+        "total": "61.54705",
+        "hold": "0.0",
+        "entryNtl": "0.00061547"
+      },
+      {
+        "coin": "LQNA",
+        "token": 129,
+        "total": "0.05493901",
+        "hold": "0.0",
+        "entryNtl": "0.09469287"
+      },
+      {
+        "coin": "STRICT",
+        "token": 133,
+        "total": "50.7358",
+        "hold": "0.0",
+        "entryNtl": "0.00050735"
+      },
+      {
+        "coin": "LUCKY",
+        "token": 143,
+        "total": "2922.14096",
+        "hold": "0.0",
+        "entryNtl": "0.03155912"
+      },
+      {
+        "coin": "SENT",
+        "token": 186,
+        "total": "1975.0",
+        "hold": "0.0",
+        "entryNtl": "1975.0"
+      },
+      {
+        "coin": "LICKO",
+        "token": 307,
+        "total": "17.78397397",
+        "hold": "0.0",
+        "entryNtl": "0.0001067"
+      }
+    ]
+  }
+}

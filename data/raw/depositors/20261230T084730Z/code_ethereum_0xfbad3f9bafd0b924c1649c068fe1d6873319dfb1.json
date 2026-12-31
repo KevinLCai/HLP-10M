@@ -1,0 +1,18 @@
+{
+  "pulled_at_utc": "2026-12-30T08:47:45Z",
+  "source": "https://ethereum-rpc.publicnode.com",
+  "request": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "eth_getCode",
+    "params": [
+      "0xfbad3f9bafd0b924c1649c068fe1d6873319dfb1",
+      "latest"
+    ]
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": "0x"
+  }
+}

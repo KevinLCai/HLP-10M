@@ -1,0 +1,190 @@
+{
+  "pulled_at_utc": "2026-12-30T08:49:40Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "spotClearinghouseState",
+    "user": "0x34198f98b7266ba4ff35485dbb34df379a438a8a"
+  },
+  "response": {
+    "balances": [
+      {
+        "coin": "USDC",
+        "token": 0,
+        "total": "0.11558837",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      },
+      {
+        "coin": "BAGS",
+        "token": 18,
+        "total": "5.06106",
+        "hold": "0.0",
+        "entryNtl": "0.00573377"
+      },
+      {
+        "coin": "GPT",
+        "token": 35,
+        "total": "21.4743771",
+        "hold": "0.0",
+        "entryNtl": "0.00002147"
+      },
+      {
+        "coin": "ARI",
+        "token": 58,
+        "total": "2.23499339",
+        "hold": "0.0",
+        "entryNtl": "0.00022349"
+      },
+      {
+        "coin": "MEOW",
+        "token": 61,
+        "total": "1.28834",
+        "hold": "0.0",
+        "entryNtl": "0.0000742"
+      },
+      {
+        "coin": "PEAR",
+        "token": 71,
+        "total": "3.653432",
+        "hold": "0.0",
+        "entryNtl": "0.00036534"
+      },
+      {
+        "coin": "NEIRO",
+        "token": 78,
+        "total": "3.220112",
+        "hold": "0.0",
+        "entryNtl": "0.00032587"
+      },
+      {
+        "coin": "BERA",
+        "token": 80,
+        "total": "0.281536",
+        "hold": "0.0",
+        "entryNtl": "0.00027801"
+      },
+      {
+        "coin": "MONAD",
+        "token": 112,
+        "total": "200.46117316",
+        "hold": "0.0",
+        "entryNtl": "0.00890047"
+      },
+      {
+        "coin": "BOZO",
+        "token": 113,
+        "total": "4.026587",
+        "hold": "0.0",
+        "entryNtl": "0.00111536"
+      },
+      {
+        "coin": "UP",
+        "token": 115,
+        "total": "0.0579242",
+        "hold": "0.0",
+        "entryNtl": "0.00005792"
+      },
+      {
+        "coin": "YEETI",
+        "token": 128,
+        "total": "1.01498",
+        "hold": "0.0",
+        "entryNtl": "0.01665368"
+      },
+      {
+        "coin": "LUCKY",
+        "token": 143,
+        "total": "5.84079",
+        "hold": "0.0",
+        "entryNtl": "0.00006308"
+      },
+      {
+        "coin": "MUNCH",
+        "token": 146,
+        "total": "8017.56196",
+        "hold": "0.0",
+        "entryNtl": "0.02966497"
+      },
+      {
+        "coin": "HYPE",
+        "token": 150,
+        "total": "729.77511291",
+        "hold": "0.0",
+        "entryNtl": "46621.53381098"
+      },
+      {
+        "coin": "SENT",
+        "token": 186,
+        "total": "2.11",
+        "hold": "0.0",
+        "entryNtl": "2.11"
+      },
+      {
+        "coin": "NEKO",
+        "token": 190,
+        "total": "3504.42477876",
+        "hold": "0.0",
+        "entryNtl": "0.29086725"
+      },
+      {
+        "coin": "UBTC",
+        "token": 197,
+        "total": "1.9187578887",
+        "hold": "0.0",
+        "entryNtl": "100358.86657"
+      },
+      {
+        "coin": "LATINA",
+        "token": 223,
+        "total": "0.9112",
+        "hold": "0.0",
+        "entryNtl": "0.00328578"
+      },
+      {
+        "coin": "USDE",
+        "token": 235,
+        "total": "265.30875359",
+        "hold": "0.0",
+        "entryNtl": "265.30875359"
+      },
+      {
+        "coin": "UFART",
+        "token": 269,
+        "total": "137922.068789",
+        "hold": "0.0",
+        "entryNtl": "40252.69926151"
+      },
+      {
+        "coin": "HPENGU",
+        "token": 292,
+        "total": "362778.56550676",
+        "hold": "0.0",
+        "entryNtl": "11057.31270146"
+      },
+      {
+        "coin": "LICKO",
+        "token": 307,
+        "total": "2948.37397222",
+        "hold": "0.0",
+        "entryNtl": "0.01769024"
+      },
+      {
+        "coin": "MAX",
+        "token": 734,
+        "total": "52338553.9996879995",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      }
+    ],
+    "tokenToAvailableAfterMaintenance": [
+      [
+        0,
+        "0.11558837"
+      ],
+      [
+        235,
+        "265.30875359"
+      ]
+    ]
+  }
+}

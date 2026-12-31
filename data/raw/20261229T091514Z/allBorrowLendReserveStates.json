@@ -1,0 +1,74 @@
+{
+  "pulled_at_utc": "2026-12-29T09:15:30Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "allBorrowLendReserveStates"
+  },
+  "response": [
+    [
+      0,
+      {
+        "borrowYearlyRate": "0.05",
+        "supplyYearlyRate": "0.0289951417",
+        "balance": "217476079.9634956121",
+        "utilization": "0.6443364814",
+        "oraclePx": "1.0",
+        "ltv": "0.0",
+        "totalSupplied": "611465336.8947428465",
+        "totalBorrowed": "393989423.6928703785"
+      }
+    ],
+    [
+      150,
+      {
+        "borrowYearlyRate": "0.05",
+        "supplyYearlyRate": "0.0",
+        "balance": "16568256.9855254292",
+        "utilization": "0.0",
+        "oraclePx": "68.346438",
+        "ltv": "0.65",
+        "totalSupplied": "16568256.9855254292",
+        "totalBorrowed": "0.0"
+      }
+    ],
+    [
+      197,
+      {
+        "borrowYearlyRate": "0.05",
+        "supplyYearlyRate": "0.0",
+        "balance": "4380.7362177835",
+        "utilization": "0.0",
+        "oraclePx": "48753.0",
+        "ltv": "0.5",
+        "totalSupplied": "4380.7362177835",
+        "totalBorrowed": "0.0"
+      }
+    ],
+    [
+      268,
+      {
+        "borrowYearlyRate": "0.05",
+        "supplyYearlyRate": "0.019400278",
+        "balance": "1599400.69998214",
+        "utilization": "0.4311172895",
+        "oraclePx": "0.99927",
+        "ltv": "0.0",
+        "totalSupplied": "2811476.8511202498",
+        "totalBorrowed": "1212076.27963058"
+      }
+    ],
+    [
+      360,
+      {
+        "borrowYearlyRate": "0.05",
+        "supplyYearlyRate": "0.0058054541",
+        "balance": "121374.54263362",
+        "utilization": "0.1290100902",
+        "oraclePx": "1.0",
+        "ltv": "0.0",
+        "totalSupplied": "139351.97930406",
+        "totalBorrowed": "17977.81142575"
+      }
+    ]
+  ]
+}

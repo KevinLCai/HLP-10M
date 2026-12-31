@@ -1,0 +1,18 @@
+{
+  "pulled_at_utc": "2026-12-30T08:49:46Z",
+  "source": "https://rpc.hyperliquid.xyz/evm",
+  "request": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "eth_getCode",
+    "params": [
+      "0x38202245202a7f05e23fe5c37bcb0004e7891669",
+      "latest"
+    ]
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": "0x"
+  }
+}

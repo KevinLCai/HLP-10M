@@ -1,0 +1,54 @@
+{
+  "pulled_at_utc": "2026-12-30T08:50:36Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "spotClearinghouseState",
+    "user": "0x2ef71b1abe1664c829d09adc9c1edc7ee6f4f927"
+  },
+  "response": {
+    "balances": [
+      {
+        "coin": "USDC",
+        "token": 0,
+        "total": "2.88457232",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      },
+      {
+        "coin": "HYPE",
+        "token": 150,
+        "total": "0.30000046",
+        "hold": "0.0",
+        "entryNtl": "18.37772817"
+      },
+      {
+        "coin": "STAR",
+        "token": 154,
+        "total": "833.04502019",
+        "hold": "0.0",
+        "entryNtl": "0.0833045"
+      },
+      {
+        "coin": "UBTC",
+        "token": 197,
+        "total": "0.9285627648",
+        "hold": "0.0",
+        "entryNtl": "43167.12"
+      },
+      {
+        "coin": "USDT0",
+        "token": 268,
+        "total": "0.01126078",
+        "hold": "0.0",
+        "entryNtl": "0.01126603"
+      },
+      {
+        "coin": "MAX",
+        "token": 734,
+        "total": "128433212.2618999928",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      }
+    ]
+  }
+}

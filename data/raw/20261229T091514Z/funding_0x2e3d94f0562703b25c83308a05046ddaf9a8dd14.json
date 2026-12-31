@@ -1,0 +1,24 @@
+{
+  "pulled_at_utc": "2026-12-29T09:22:19Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "userFunding",
+    "user": "0x2e3d94f0562703b25c83308a05046ddaf9a8dd14",
+    "startTime": 1797326114553,
+    "endTime": 1798535714553
+  },
+  "response": {
+    "rows": [],
+    "meta": {
+      "pages": 1,
+      "n_rows": 0,
+      "start_ms": 1797326114553,
+      "end_ms": 1798535714553,
+      "first_time": null,
+      "last_time": null,
+      "hit_hard_cap": false,
+      "stalled": false,
+      "page_size": 500
+    }
+  }
+}

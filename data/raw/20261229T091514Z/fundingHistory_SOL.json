@@ -1,0 +1,4345 @@
+{
+  "pulled_at_utc": "2026-12-29T09:32:19Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "fundingHistory",
+    "coin": "SOL",
+    "startTime": 1795943714553,
+    "endTime": 1798535714553
+  },
+  "response": {
+    "rows": [
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000016141",
+        "premium": "-0.0005129132",
+        "time": 1795946400032
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000031174",
+        "premium": "-0.0005249395",
+        "time": 1795950000119
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000092443",
+        "premium": "-0.0004260458",
+        "time": 1795953600047
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000040274",
+        "premium": "-0.0004677805",
+        "time": 1795957200010
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003787532",
+        "time": 1795960800024
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002440271",
+        "time": 1795964400031
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002983743",
+        "time": 1795968000022
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003416702",
+        "time": 1795971600033
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003993592",
+        "time": 1795975200033
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000120261",
+        "premium": "-0.000403791",
+        "time": 1795978800038
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000067211",
+        "premium": "-0.0004462308",
+        "time": 1795982400052
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003698619",
+        "time": 1795986000042
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000037827",
+        "premium": "-0.0004697382",
+        "time": 1795989600004
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000040627",
+        "premium": "-0.0005325017",
+        "time": 1795993200051
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000025935",
+        "premium": "-0.0005207479",
+        "time": 1795996800055
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.000001175",
+        "premium": "-0.0005093997",
+        "time": 1796000400038
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000002975",
+        "premium": "-0.0004761997",
+        "time": 1796004000035
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003828171",
+        "time": 1796007600006
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003327706",
+        "time": 1796011200018
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000002061",
+        "premium": "-0.0004983514",
+        "time": 1796014800060
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000002848",
+        "premium": "-0.000477216",
+        "time": 1796018400048
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000124983",
+        "premium": "-0.0004000135",
+        "time": 1796022000035
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003165597",
+        "time": 1796025600013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000088167",
+        "premium": "-0.0004294667",
+        "time": 1796029200031
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000022357",
+        "premium": "-0.000517886",
+        "time": 1796032800009
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000054875",
+        "premium": "-0.0005439003",
+        "time": 1796036400059
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000025624",
+        "premium": "-0.0005204991",
+        "time": 1796040000072
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000002128",
+        "premium": "-0.0005017025",
+        "time": 1796043600034
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000041039",
+        "premium": "-0.0004671687",
+        "time": 1796047200020
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000098676",
+        "premium": "-0.0004210595",
+        "time": 1796050800028
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003953501",
+        "time": 1796054400022
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003681455",
+        "time": 1796058000016
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003105835",
+        "time": 1796061600046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003226814",
+        "time": 1796065200013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.00032447",
+        "time": 1796068800051
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002809151",
+        "time": 1796072400015
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002911017",
+        "time": 1796076000062
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002607385",
+        "time": 1796079600039
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002859102",
+        "time": 1796083200007
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000119068",
+        "premium": "-0.0004047459",
+        "time": 1796086800115
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003893894",
+        "time": 1796090400017
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002775187",
+        "time": 1796094000033
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003098028",
+        "time": 1796097600050
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003298441",
+        "time": 1796101200007
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003278661",
+        "time": 1796104800054
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003232719",
+        "time": 1796108400012
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002848407",
+        "time": 1796112000046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003260266",
+        "time": 1796115600047
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002653241",
+        "time": 1796119200055
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002716143",
+        "time": 1796122800025
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002589578",
+        "time": 1796126400038
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002573958",
+        "time": 1796130000078
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002969028",
+        "time": 1796133600038
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003461886",
+        "time": 1796137200023
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003350439",
+        "time": 1796140800056
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000122122",
+        "premium": "-0.0004023027",
+        "time": 1796144400054
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003833627",
+        "time": 1796148000050
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003666876",
+        "time": 1796151600002
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003898558",
+        "time": 1796155200003
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000122422",
+        "premium": "-0.0004020622",
+        "time": 1796158800022
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000076722",
+        "premium": "-0.0004386226",
+        "time": 1796162400024
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000015211",
+        "premium": "-0.0005121687",
+        "time": 1796166000061
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000019415",
+        "premium": "-0.000515532",
+        "time": 1796169600013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000058438",
+        "premium": "-0.0005467506",
+        "time": 1796173200059
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000076087",
+        "premium": "-0.0005608696",
+        "time": 1796176800028
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000011542",
+        "premium": "-0.0005092339",
+        "time": 1796180400065
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000072198",
+        "premium": "-0.0005577588",
+        "time": 1796184000058
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000059875",
+        "premium": "-0.0005478999",
+        "time": 1796187600059
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000107061",
+        "premium": "-0.000585649",
+        "time": 1796191200032
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000126123",
+        "premium": "-0.0006008986",
+        "time": 1796194800047
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.000007312",
+        "premium": "-0.0005584957",
+        "time": 1796198400005
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003930799",
+        "time": 1796202000000
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003922594",
+        "time": 1796205600043
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000009192",
+        "premium": "-0.0004264643",
+        "time": 1796209200028
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000090385",
+        "premium": "-0.000427692",
+        "time": 1796212800042
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003941325",
+        "time": 1796216400040
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003374675",
+        "time": 1796220000051
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003607061",
+        "time": 1796223600048
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000085263",
+        "premium": "-0.0004317896",
+        "time": 1796227200010
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000373384",
+        "time": 1796230800053
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002726525",
+        "time": 1796234400111
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001211676",
+        "time": 1796238000026
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001946336",
+        "time": 1796241600017
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001742814",
+        "time": 1796245200017
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000251322",
+        "time": 1796248800044
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000006071",
+        "premium": "-0.0004514322",
+        "time": 1796252400062
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000150729",
+        "premium": "-0.0006205833",
+        "time": 1796256000037
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000157109",
+        "premium": "-0.0006256871",
+        "time": 1796259600005
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000165626",
+        "premium": "-0.0006325007",
+        "time": 1796263200003
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000174597",
+        "premium": "-0.0006396774",
+        "time": 1796266800063
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000113215",
+        "premium": "-0.0005905723",
+        "time": 1796270400027
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000183808",
+        "premium": "-0.0006470468",
+        "time": 1796274000032
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000367139",
+        "premium": "-0.0007937111",
+        "time": 1796277600093
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000367843",
+        "premium": "-0.0007942745",
+        "time": 1796281200012
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000287145",
+        "premium": "-0.0007297159",
+        "time": 1796284800003
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.000007464",
+        "premium": "-0.0005597123",
+        "time": 1796288400003
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000205708",
+        "premium": "-0.0006645664",
+        "time": 1796292000058
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000096323",
+        "premium": "-0.0005770584",
+        "time": 1796295600116
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000390801",
+        "time": 1796299200062
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000001042",
+        "premium": "-0.0005008334",
+        "time": 1796302800011
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003741765",
+        "time": 1796306400008
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003154147",
+        "time": 1796310000061
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003236747",
+        "time": 1796313600041
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002610471",
+        "time": 1796317200013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002102406",
+        "time": 1796320800064
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000886169",
+        "time": 1796324400043
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002796296",
+        "time": 1796328000022
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002996636",
+        "time": 1796331600000
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002880336",
+        "time": 1796335200115
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000575517",
+        "time": 1796338800012
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000990113",
+        "time": 1796342400027
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000691585",
+        "time": 1796346000046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001040757",
+        "time": 1796349600057
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001471356",
+        "time": 1796353200061
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001810795",
+        "time": 1796356800086
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001738067",
+        "time": 1796360400005
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001536756",
+        "time": 1796364000118
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001370142",
+        "time": 1796367600046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001647718",
+        "time": 1796371200019
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000115292",
+        "time": 1796374800046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001061161",
+        "time": 1796378400046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000704293",
+        "time": 1796382000015
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000719726",
+        "time": 1796385600018
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "0.0000920047",
+        "time": 1796389200057
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "0.000256853",
+        "time": 1796392800036
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "0.0002891178",
+        "time": 1796396400031
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "0.0001506964",
+        "time": 1796400000005
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "0.000051459",
+        "time": 1796403600018
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "0.0000056413",
+        "time": 1796407200013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001222673",
+        "time": 1796410800050
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001920762",
+        "time": 1796414400011
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003247894",
+        "time": 1796418000051
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003609889",
+        "time": 1796421600015
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000307717",
+        "premium": "-0.000746174",
+        "time": 1796425200025
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000328683",
+        "premium": "-0.0007629466",
+        "time": 1796428800022
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003509273",
+        "time": 1796432400012
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002953794",
+        "time": 1796436000057
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003736649",
+        "time": 1796439600071
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000093504",
+        "premium": "-0.0004251969",
+        "time": 1796443200012
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000037421",
+        "premium": "-0.0004700636",
+        "time": 1796446800053
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000016144",
+        "premium": "-0.0005129152",
+        "time": 1796450400016
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000037256",
+        "premium": "-0.0005298052",
+        "time": 1796454000006
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000012355",
+        "premium": "-0.0004901159",
+        "time": 1796457600074
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003693536",
+        "time": 1796461200009
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003007635",
+        "time": 1796464800014
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003043526",
+        "time": 1796468400077
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000250528",
+        "time": 1796472000084
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000059676",
+        "premium": "-0.0004522591",
+        "time": 1796475600024
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003644745",
+        "time": 1796479200049
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000067215",
+        "premium": "-0.0004462276",
+        "time": 1796482800108
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000058532",
+        "premium": "-0.0004531745",
+        "time": 1796486400016
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003112249",
+        "time": 1796490000059
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001870723",
+        "time": 1796493600018
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002402995",
+        "time": 1796497200015
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003155219",
+        "time": 1796500800039
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000295489",
+        "time": 1796504400055
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003560626",
+        "time": 1796508000002
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000076571",
+        "premium": "-0.0004387434",
+        "time": 1796511600036
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000053986",
+        "premium": "-0.0004568111",
+        "time": 1796515200058
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000049951",
+        "premium": "-0.0004600388",
+        "time": 1796518800017
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000007645",
+        "premium": "-0.0004938843",
+        "time": 1796522400035
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000008167",
+        "premium": "-0.0004934664",
+        "time": 1796526000082
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000029053",
+        "premium": "-0.0005232421",
+        "time": 1796529600051
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000009898",
+        "premium": "-0.0005079184",
+        "time": 1796533200005
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000056679",
+        "premium": "-0.000545343",
+        "time": 1796536800007
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003546213",
+        "time": 1796540400025
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003797551",
+        "time": 1796544000007
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000099939",
+        "premium": "-0.0004200486",
+        "time": 1796547600094
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000098968",
+        "premium": "-0.0004208253",
+        "time": 1796551200065
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000032989",
+        "premium": "-0.0004736087",
+        "time": 1796554800031
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000027977",
+        "premium": "-0.0005223813",
+        "time": 1796558400027
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003538469",
+        "time": 1796562000047
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000003879",
+        "premium": "-0.0004689683",
+        "time": 1796565600022
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000052813",
+        "premium": "-0.0004577494",
+        "time": 1796569200029
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000009045",
+        "premium": "-0.0004276398",
+        "time": 1796572800014
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000053369",
+        "premium": "-0.0004573052",
+        "time": 1796576400064
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.000003484",
+        "premium": "-0.0005278722",
+        "time": 1796580000009
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000003401",
+        "premium": "-0.0004972789",
+        "time": 1796583600046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000059196",
+        "premium": "-0.0004526435",
+        "time": 1796587200016
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000006223",
+        "premium": "-0.000450216",
+        "time": 1796590800003
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000104656",
+        "premium": "-0.0005837251",
+        "time": 1796594400072
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000040829",
+        "premium": "-0.0004673365",
+        "time": 1796598000052
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003900109",
+        "time": 1796601600004
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000006263",
+        "premium": "-0.0004949898",
+        "time": 1796605200052
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000003168",
+        "premium": "-0.0004746561",
+        "time": 1796608800073
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000375605",
+        "time": 1796612400055
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000062387",
+        "premium": "-0.0004500904",
+        "time": 1796616000022
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000005056",
+        "premium": "-0.0004959555",
+        "time": 1796619600059
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000173309",
+        "premium": "-0.0006386475",
+        "time": 1796623200077
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000130915",
+        "premium": "-0.0006047322",
+        "time": 1796626800030
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000037577",
+        "premium": "-0.0005300616",
+        "time": 1796630400042
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000046151",
+        "premium": "-0.0004630788",
+        "time": 1796634000042
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000026906",
+        "premium": "-0.0005215248",
+        "time": 1796637600023
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000073372",
+        "premium": "-0.0005586978",
+        "time": 1796641200000
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000095689",
+        "premium": "-0.0005765512",
+        "time": 1796644800023
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000098569",
+        "premium": "-0.0005788555",
+        "time": 1796648400063
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000022264",
+        "premium": "-0.0005178109",
+        "time": 1796652000055
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000068128",
+        "premium": "-0.0004454973",
+        "time": 1796655600050
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002770622",
+        "time": 1796659200003
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000014182",
+        "premium": "-0.0004886545",
+        "time": 1796662800042
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000050772",
+        "premium": "-0.0005406179",
+        "time": 1796666400010
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000051244",
+        "premium": "-0.0004590045",
+        "time": 1796670000060
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000059838",
+        "premium": "-0.0004521294",
+        "time": 1796673600046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003601468",
+        "time": 1796677200010
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003588273",
+        "time": 1796680800082
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003398304",
+        "time": 1796684400041
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000021584",
+        "premium": "-0.0004827329",
+        "time": 1796688000014
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000014039",
+        "premium": "-0.0004887687",
+        "time": 1796691600058
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000066804",
+        "premium": "-0.0004465568",
+        "time": 1796695200063
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000063009",
+        "premium": "-0.0004495928",
+        "time": 1796698800044
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000006904",
+        "premium": "-0.0004447681",
+        "time": 1796702400046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000014656",
+        "premium": "-0.0005117246",
+        "time": 1796706000047
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000004093",
+        "premium": "-0.0005032746",
+        "time": 1796709600043
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000042433",
+        "premium": "-0.0005339463",
+        "time": 1796713200011
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000040868",
+        "premium": "-0.0004673056",
+        "time": 1796716800049
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000002443",
+        "premium": "-0.0005019542",
+        "time": 1796720400001
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000385717",
+        "time": 1796724000028
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003867554",
+        "time": 1796727600029
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000363428",
+        "time": 1796731200015
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000084639",
+        "premium": "-0.0004322886",
+        "time": 1796734800001
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000018791",
+        "premium": "-0.000484967",
+        "time": 1796738400046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000086644",
+        "premium": "-0.0004306845",
+        "time": 1796742000026
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000028886",
+        "premium": "-0.0004768911",
+        "time": 1796745600011
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000015213",
+        "premium": "-0.0005121703",
+        "time": 1796749200030
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000016454",
+        "premium": "-0.000513163",
+        "time": 1796752800037
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000039829",
+        "premium": "-0.0005318635",
+        "time": 1796756400006
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000001494",
+        "premium": "-0.000501195",
+        "time": 1796760000010
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000000289",
+        "premium": "-0.0004976877",
+        "time": 1796763600069
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000036346",
+        "premium": "-0.0005290764",
+        "time": 1796767200047
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000050062",
+        "premium": "-0.0004599508",
+        "time": 1796770800081
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000034764",
+        "premium": "-0.0004721887",
+        "time": 1796774400060
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000060724",
+        "premium": "-0.0005485788",
+        "time": 1796778000056
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000038486",
+        "premium": "-0.0004692113",
+        "time": 1796781600056
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000060631",
+        "premium": "-0.0005485049",
+        "time": 1796785200033
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000075162",
+        "premium": "-0.0005601295",
+        "time": 1796788800007
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000053603",
+        "premium": "-0.0005428823",
+        "time": 1796792400049
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000077407",
+        "premium": "-0.000561926",
+        "time": 1796796000127
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000121489",
+        "premium": "-0.0005971909",
+        "time": 1796799600023
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000021955",
+        "premium": "-0.0005175641",
+        "time": 1796803200007
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000030975",
+        "premium": "-0.0005247802",
+        "time": 1796806800014
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000036567",
+        "premium": "-0.0004707464",
+        "time": 1796810400034
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000029029",
+        "premium": "-0.0004767767",
+        "time": 1796814000040
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000040336",
+        "premium": "-0.0004677316",
+        "time": 1796817600045
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000073403",
+        "premium": "-0.0004412778",
+        "time": 1796821200045
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.000000385",
+        "premium": "-0.0005030803",
+        "time": 1796824800013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000027711",
+        "premium": "-0.0005221691",
+        "time": 1796828400009
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000095125",
+        "premium": "-0.0005761003",
+        "time": 1796832000009
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000189368",
+        "premium": "-0.0006514944",
+        "time": 1796835600041
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000176465",
+        "premium": "-0.0006411721",
+        "time": 1796839200013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000107277",
+        "premium": "-0.0005858214",
+        "time": 1796842800000
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000051781",
+        "premium": "-0.0004585749",
+        "time": 1796846400045
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000067196",
+        "premium": "-0.0005537566",
+        "time": 1796850000125
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000134431",
+        "premium": "-0.0006075449",
+        "time": 1796853600060
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000121486",
+        "premium": "-0.0005971884",
+        "time": 1796857200030
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000002294",
+        "premium": "-0.0004816479",
+        "time": 1796860800012
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.00000007",
+        "premium": "-0.0005005597",
+        "time": 1796864400021
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000035609",
+        "premium": "-0.0004715127",
+        "time": 1796868000040
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000048217",
+        "premium": "-0.0004614261",
+        "time": 1796871600041
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000081538",
+        "premium": "-0.0004347693",
+        "time": 1796875200069
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000065109",
+        "premium": "-0.0004479128",
+        "time": 1796878800070
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000072916",
+        "premium": "-0.0004416673",
+        "time": 1796882400031
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003827511",
+        "time": 1796886000023
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003375007",
+        "time": 1796889600038
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000081423",
+        "premium": "-0.0004348616",
+        "time": 1796893200030
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003953994",
+        "time": 1796896800000
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003505494",
+        "time": 1796900400056
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003288457",
+        "time": 1796904000009
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000371647",
+        "time": 1796907600070
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003979968",
+        "time": 1796911200048
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000075518",
+        "premium": "-0.0004395852",
+        "time": 1796914800029
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.000008686",
+        "premium": "-0.000569488",
+        "time": 1796918400052
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000066839",
+        "premium": "-0.0005534713",
+        "time": 1796922000057
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000101617",
+        "premium": "-0.0005812933",
+        "time": 1796925600025
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000144771",
+        "premium": "-0.0006158168",
+        "time": 1796929200024
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000110774",
+        "premium": "-0.0005886191",
+        "time": 1796932800017
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000099333",
+        "premium": "-0.0005794667",
+        "time": 1796936400064
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000044943",
+        "premium": "-0.0005359542",
+        "time": 1796940000066
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000045977",
+        "premium": "-0.0005367816",
+        "time": 1796943600040
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000192886",
+        "premium": "-0.0006543087",
+        "time": 1796947200021
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000029317",
+        "premium": "-0.0005234533",
+        "time": 1796950800059
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000026383",
+        "premium": "-0.0005211065",
+        "time": 1796954400019
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.000007453",
+        "premium": "-0.0005596238",
+        "time": 1796958000028
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000135356",
+        "premium": "-0.000608285",
+        "time": 1796961600002
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000070597",
+        "premium": "-0.0005564778",
+        "time": 1796965200016
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000132999",
+        "premium": "-0.0006063988",
+        "time": 1796968800000
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000063728",
+        "premium": "-0.0005509827",
+        "time": 1796972400032
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000089752",
+        "premium": "-0.0005718016",
+        "time": 1796976000037
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000060144",
+        "premium": "-0.0005481149",
+        "time": 1796979600011
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.000004524",
+        "premium": "-0.0005361919",
+        "time": 1796983200004
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000068485",
+        "premium": "-0.0004452119",
+        "time": 1796986800044
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000043645",
+        "premium": "-0.000465084",
+        "time": 1796990400021
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000038902",
+        "premium": "-0.0004688788",
+        "time": 1796994000002
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000039317",
+        "premium": "-0.0004685464",
+        "time": 1796997600038
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003448943",
+        "time": 1797001200112
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002198489",
+        "time": 1797004800013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003454423",
+        "time": 1797008400015
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002620285",
+        "time": 1797012000034
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002703246",
+        "time": 1797015600044
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002796993",
+        "time": 1797019200055
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002106105",
+        "time": 1797022800007
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002324769",
+        "time": 1797026400073
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003000314",
+        "time": 1797030000044
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002688399",
+        "time": 1797033600013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002444267",
+        "time": 1797037200051
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002569991",
+        "time": 1797040800009
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002804048",
+        "time": 1797044400003
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002828135",
+        "time": 1797048000013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002554226",
+        "time": 1797051600030
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002779723",
+        "time": 1797055200009
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002694818",
+        "time": 1797058800039
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003096028",
+        "time": 1797062400018
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003551871",
+        "time": 1797066000017
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000099198",
+        "premium": "-0.0004206412",
+        "time": 1797069600014
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000042697",
+        "premium": "-0.0004658426",
+        "time": 1797073200031
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003930159",
+        "time": 1797076800025
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000124535",
+        "premium": "-0.0004003719",
+        "time": 1797080400082
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003693586",
+        "time": 1797084000027
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003980488",
+        "time": 1797087600028
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000002525",
+        "premium": "-0.0004979799",
+        "time": 1797091200056
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000039399",
+        "premium": "-0.0004684807",
+        "time": 1797094800056
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000056554",
+        "premium": "-0.0004547571",
+        "time": 1797098400019
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000031782",
+        "premium": "-0.000474574",
+        "time": 1797102000019
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000007638",
+        "premium": "-0.00050611",
+        "time": 1797105600024
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000001857",
+        "premium": "-0.0004851442",
+        "time": 1797109200017
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000021204",
+        "premium": "-0.000483037",
+        "time": 1797112800003
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000031469",
+        "premium": "-0.0004748247",
+        "time": 1797116400047
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000033417",
+        "premium": "-0.0004732668",
+        "time": 1797120000078
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000013855",
+        "premium": "-0.0004889161",
+        "time": 1797123600004
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000096887",
+        "premium": "-0.0004224907",
+        "time": 1797127200014
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000361152",
+        "time": 1797130800062
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000368031",
+        "time": 1797134400059
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000350106",
+        "time": 1797138000010
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000093756",
+        "premium": "-0.0004249949",
+        "time": 1797141600039
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000047018",
+        "premium": "-0.0004623853",
+        "time": 1797145200017
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000074083",
+        "premium": "-0.000440734",
+        "time": 1797148800019
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003995598",
+        "time": 1797152400093
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000113472",
+        "premium": "-0.0004092223",
+        "time": 1797156000084
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000062679",
+        "premium": "-0.0004498567",
+        "time": 1797159600052
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000049799",
+        "premium": "-0.0004601607",
+        "time": 1797163200050
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000011952",
+        "premium": "-0.0004904384",
+        "time": 1797166800014
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000033369",
+        "premium": "-0.0004733045",
+        "time": 1797170400021
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000117212",
+        "premium": "-0.0004062302",
+        "time": 1797174000049
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000046902",
+        "premium": "-0.0004624786",
+        "time": 1797177600012
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000016698",
+        "premium": "-0.0005133584",
+        "time": 1797181200055
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000048083",
+        "premium": "-0.0004615338",
+        "time": 1797184800002
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000108077",
+        "premium": "-0.0004135388",
+        "time": 1797188400034
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000062866",
+        "premium": "-0.000449707",
+        "time": 1797192000056
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000072558",
+        "premium": "-0.0004419535",
+        "time": 1797195600083
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000084959",
+        "premium": "-0.0004320331",
+        "time": 1797199200031
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000053976",
+        "premium": "-0.0004568195",
+        "time": 1797202800029
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000048961",
+        "premium": "-0.0004608314",
+        "time": 1797206400021
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000078163",
+        "premium": "-0.0004374697",
+        "time": 1797210000061
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000036858",
+        "premium": "-0.0004705138",
+        "time": 1797213600075
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000008156",
+        "premium": "-0.000434752",
+        "time": 1797217200053
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003987942",
+        "time": 1797220800022
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003301784",
+        "time": 1797224400009
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003671994",
+        "time": 1797228000053
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003748527",
+        "time": 1797231600047
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000085718",
+        "premium": "-0.000431426",
+        "time": 1797235200026
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000001406",
+        "premium": "-0.0004988752",
+        "time": 1797238800016
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000065637",
+        "premium": "-0.0005525096",
+        "time": 1797242400013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000009205",
+        "premium": "-0.0005073642",
+        "time": 1797246000045
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000013793",
+        "premium": "-0.0004889658",
+        "time": 1797249600017
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000020517",
+        "premium": "-0.0004835865",
+        "time": 1797253200073
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000094407",
+        "premium": "-0.0004244747",
+        "time": 1797256800018
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000122367",
+        "premium": "-0.0004021065",
+        "time": 1797260400019
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003985205",
+        "time": 1797264000029
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003968504",
+        "time": 1797267600049
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000052042",
+        "premium": "-0.0004583665",
+        "time": 1797271200035
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000028714",
+        "premium": "-0.0004770288",
+        "time": 1797274800026
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000015874",
+        "premium": "-0.0004873009",
+        "time": 1797278400045
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000033208",
+        "premium": "-0.0004734334",
+        "time": 1797282000011
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000053545",
+        "premium": "-0.0005428364",
+        "time": 1797285600030
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000087031",
+        "premium": "-0.0005696251",
+        "time": 1797289200046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000072646",
+        "premium": "-0.0005581165",
+        "time": 1797292800053
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000106718",
+        "premium": "-0.0005853741",
+        "time": 1797296400010
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000148531",
+        "premium": "-0.0006188252",
+        "time": 1797300000030
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.000015923",
+        "premium": "-0.0006273838",
+        "time": 1797303600056
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000150775",
+        "premium": "-0.00062062",
+        "time": 1797307200031
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000165634",
+        "premium": "-0.0006325075",
+        "time": 1797310800061
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000105279",
+        "premium": "-0.0005842231",
+        "time": 1797314400040
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000057684",
+        "premium": "-0.0005461471",
+        "time": 1797318000038
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000035601",
+        "premium": "-0.0005284808",
+        "time": 1797321600035
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000052236",
+        "premium": "-0.0004582113",
+        "time": 1797325200074
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000044112",
+        "premium": "-0.00046471",
+        "time": 1797328800036
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000109612",
+        "premium": "-0.0004123105",
+        "time": 1797332400054
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000039876",
+        "premium": "-0.0004680994",
+        "time": 1797336000026
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000070552",
+        "premium": "-0.0004435587",
+        "time": 1797339600042
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000058881",
+        "premium": "-0.0005471047",
+        "time": 1797343200031
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000071048",
+        "premium": "-0.0005568388",
+        "time": 1797346800045
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000031725",
+        "premium": "-0.0005253796",
+        "time": 1797350400065
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000022565",
+        "premium": "-0.0005180522",
+        "time": 1797354000032
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000040954",
+        "premium": "-0.0005327629",
+        "time": 1797357600003
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000000596",
+        "premium": "-0.0004952323",
+        "time": 1797361200046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000005794",
+        "premium": "-0.0004953649",
+        "time": 1797364800007
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000004535",
+        "premium": "-0.0004637202",
+        "time": 1797368400049
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000104742",
+        "premium": "-0.0004162061",
+        "time": 1797372000030
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000123574",
+        "premium": "-0.0004011405",
+        "time": 1797375600009
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003926873",
+        "time": 1797379200067
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.00038116",
+        "time": 1797382800009
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003656712",
+        "time": 1797386400065
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000347999",
+        "time": 1797390000032
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.00030163",
+        "time": 1797393600026
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003676661",
+        "time": 1797397200041
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003637425",
+        "time": 1797400800033
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000116617",
+        "premium": "-0.0004067067",
+        "time": 1797404400037
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000102516",
+        "premium": "-0.000417987",
+        "time": 1797408000027
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000080748",
+        "premium": "-0.0004354015",
+        "time": 1797411600004
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000035119",
+        "premium": "-0.0004719048",
+        "time": 1797415200065
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000015126",
+        "premium": "-0.000512101",
+        "time": 1797418800020
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000049517",
+        "premium": "-0.0004603864",
+        "time": 1797422400050
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003753508",
+        "time": 1797426000059
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000037715",
+        "premium": "-0.0005301717",
+        "time": 1797429600002
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000033965",
+        "premium": "-0.0004728281",
+        "time": 1797433200021
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000020268",
+        "premium": "-0.0004837859",
+        "time": 1797436800001
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000081678",
+        "premium": "-0.0004346577",
+        "time": 1797440400005
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003569961",
+        "time": 1797444000013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003134508",
+        "time": 1797447600021
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003123452",
+        "time": 1797451200048
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003927104",
+        "time": 1797454800019
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000046243",
+        "premium": "-0.0004630057",
+        "time": 1797458400019
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000123791",
+        "premium": "-0.0004009669",
+        "time": 1797462000016
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000038401",
+        "premium": "-0.000469279",
+        "time": 1797465600052
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000102527",
+        "premium": "-0.0004179781",
+        "time": 1797469200001
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000028618",
+        "premium": "-0.0004771053",
+        "time": 1797472800047
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003646264",
+        "time": 1797476400001
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002554368",
+        "time": 1797480000057
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002418251",
+        "time": 1797483600064
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000171681",
+        "time": 1797487200043
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001189584",
+        "time": 1797490800035
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001368051",
+        "time": 1797494400006
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001568",
+        "time": 1797498000034
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002081231",
+        "time": 1797501600031
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001240346",
+        "time": 1797505200054
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001778108",
+        "time": 1797508800029
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003192937",
+        "time": 1797512400071
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000389803",
+        "time": 1797516000047
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000123431",
+        "premium": "-0.0004012548",
+        "time": 1797519600032
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003940854",
+        "time": 1797523200010
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003340961",
+        "time": 1797526800001
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000114895",
+        "time": 1797530400042
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001118427",
+        "time": 1797534000014
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002716753",
+        "time": 1797537600045
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000300625",
+        "time": 1797541200024
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003618105",
+        "time": 1797544800005
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003782986",
+        "time": 1797548400065
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000081991",
+        "premium": "-0.0004344075",
+        "time": 1797552000018
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000089273",
+        "premium": "-0.0004285817",
+        "time": 1797555600052
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000009077",
+        "premium": "-0.0004927383",
+        "time": 1797559200079
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000048981",
+        "premium": "-0.0004608151",
+        "time": 1797562800042
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000106035",
+        "premium": "-0.0004151716",
+        "time": 1797566400063
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000113594",
+        "premium": "-0.0004091245",
+        "time": 1797570000057
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003892731",
+        "time": 1797573600047
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003924731",
+        "time": 1797577200062
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003418853",
+        "time": 1797580800038
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000095349",
+        "premium": "-0.000423721",
+        "time": 1797584400020
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000100546",
+        "premium": "-0.0004195632",
+        "time": 1797588000051
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000044735",
+        "premium": "-0.0004642118",
+        "time": 1797591600064
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003961091",
+        "time": 1797595200004
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003286418",
+        "time": 1797598800063
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003597268",
+        "time": 1797602400081
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003392867",
+        "time": 1797606000040
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003471463",
+        "time": 1797609600000
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002280115",
+        "time": 1797613200060
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003030639",
+        "time": 1797616800037
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000359054",
+        "time": 1797620400043
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003842915",
+        "time": 1797624000011
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000083517",
+        "premium": "-0.0004331861",
+        "time": 1797627600041
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003724742",
+        "time": 1797631200066
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003666967",
+        "time": 1797634800008
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000364999",
+        "time": 1797638400062
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002064948",
+        "time": 1797642000010
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002274318",
+        "time": 1797645600025
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001421302",
+        "time": 1797649200065
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002025237",
+        "time": 1797652800051
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.00017126",
+        "time": 1797656400060
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000088689",
+        "time": 1797660000048
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000944272",
+        "time": 1797663600031
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001118059",
+        "time": 1797667200007
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001827769",
+        "time": 1797670800029
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002671479",
+        "time": 1797674400010
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002849719",
+        "time": 1797678000005
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002781468",
+        "time": 1797681600051
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000103582",
+        "premium": "-0.0004171346",
+        "time": 1797685200059
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000039611",
+        "premium": "-0.000468311",
+        "time": 1797688800000
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000063576",
+        "premium": "-0.0004491389",
+        "time": 1797692400097
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000063076",
+        "premium": "-0.0004495395",
+        "time": 1797696000026
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000123091",
+        "premium": "-0.0004015271",
+        "time": 1797699600019
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000045754",
+        "premium": "-0.0004633969",
+        "time": 1797703200066
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000009365",
+        "premium": "-0.0004250802",
+        "time": 1797706800021
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000092404",
+        "premium": "-0.0004260769",
+        "time": 1797710400035
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000046141",
+        "premium": "-0.0004630873",
+        "time": 1797714000055
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000379969",
+        "time": 1797717600043
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000103505",
+        "premium": "-0.0004171957",
+        "time": 1797721200015
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000119205",
+        "premium": "-0.0004046357",
+        "time": 1797724800043
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000009228",
+        "premium": "-0.0004261762",
+        "time": 1797728400023
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000062031",
+        "premium": "-0.0004503753",
+        "time": 1797732000047
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000048075",
+        "premium": "-0.0004615403",
+        "time": 1797735600051
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003590641",
+        "time": 1797739200048
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000064001",
+        "premium": "-0.0004487989",
+        "time": 1797742800003
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003625825",
+        "time": 1797746400058
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002482578",
+        "time": 1797750000049
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003146291",
+        "time": 1797753600054
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000109486",
+        "premium": "-0.0004124114",
+        "time": 1797757200051
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000007797",
+        "premium": "-0.0004376242",
+        "time": 1797760800058
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000054447",
+        "premium": "-0.0004564425",
+        "time": 1797764400025
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000038428",
+        "premium": "-0.0004692572",
+        "time": 1797768000028
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003776102",
+        "time": 1797771600050
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002508256",
+        "time": 1797775200051
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000116946",
+        "premium": "-0.000406443",
+        "time": 1797778800040
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000081893",
+        "premium": "-0.0004344859",
+        "time": 1797782400063
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000074417",
+        "premium": "-0.0004404661",
+        "time": 1797786000042
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000088379",
+        "premium": "-0.000429297",
+        "time": 1797789600001
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000068199",
+        "premium": "-0.0005545591",
+        "time": 1797793200046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000107449",
+        "premium": "-0.0005859595",
+        "time": 1797796800000
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003542969",
+        "time": 1797800400059
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000050227",
+        "premium": "-0.0004598187",
+        "time": 1797804000081
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000013965",
+        "premium": "-0.0004888277",
+        "time": 1797807600069
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000075777",
+        "premium": "-0.0005606218",
+        "time": 1797811200018
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000056356",
+        "premium": "-0.0004549155",
+        "time": 1797814800020
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003765365",
+        "time": 1797818400038
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000098667",
+        "premium": "-0.0004210665",
+        "time": 1797822000020
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000080532",
+        "premium": "-0.0004355748",
+        "time": 1797825600013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003878267",
+        "time": 1797829200047
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003901864",
+        "time": 1797832800044
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003809713",
+        "time": 1797836400022
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000040362",
+        "premium": "-0.0004677102",
+        "time": 1797840000082
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000011971",
+        "premium": "-0.0004904231",
+        "time": 1797843600041
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000078549",
+        "premium": "-0.0004371604",
+        "time": 1797847200067
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003974282",
+        "time": 1797850800058
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003728163",
+        "time": 1797854400023
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000030034",
+        "premium": "-0.000475973",
+        "time": 1797858000017
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000035337",
+        "premium": "-0.0004717308",
+        "time": 1797861600053
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000005239",
+        "premium": "-0.000495809",
+        "time": 1797865200052
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000035257",
+        "premium": "-0.0004717944",
+        "time": 1797868800005
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000075444",
+        "premium": "-0.0004396449",
+        "time": 1797872400048
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000093589",
+        "premium": "-0.0004251286",
+        "time": 1797876000011
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000075679",
+        "premium": "-0.0004394566",
+        "time": 1797879600035
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003952726",
+        "time": 1797883200092
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000333739",
+        "time": 1797886800067
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003385806",
+        "time": 1797890400043
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002689241",
+        "time": 1797894000044
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003213327",
+        "time": 1797897600044
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003317994",
+        "time": 1797901200033
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000002617",
+        "premium": "-0.0004790637",
+        "time": 1797904800027
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000369614",
+        "time": 1797908400018
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002707541",
+        "time": 1797912000016
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000239733",
+        "time": 1797915600006
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000105004",
+        "premium": "-0.0004159971",
+        "time": 1797919200001
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.000004084",
+        "premium": "-0.0005326717",
+        "time": 1797922800028
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000013616",
+        "premium": "-0.0005108925",
+        "time": 1797926400018
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000088531",
+        "premium": "-0.0004291754",
+        "time": 1797930000016
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000084866",
+        "premium": "-0.0004321075",
+        "time": 1797933600027
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003690717",
+        "time": 1797937200006
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002813629",
+        "time": 1797940800065
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003678696",
+        "time": 1797944400005
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000105299",
+        "premium": "-0.0004157607",
+        "time": 1797948000052
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003410166",
+        "time": 1797951600007
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000089315",
+        "premium": "-0.0004285482",
+        "time": 1797955200005
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000064992",
+        "premium": "-0.0004480063",
+        "time": 1797958800023
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000064195",
+        "premium": "-0.0004486439",
+        "time": 1797962400062
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000008241",
+        "premium": "-0.0004340722",
+        "time": 1797966000018
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.00001089",
+        "premium": "-0.0004128797",
+        "time": 1797969600029
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002551271",
+        "time": 1797973200053
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001851746",
+        "time": 1797976800040
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002807896",
+        "time": 1797980400003
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003136822",
+        "time": 1797984000038
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003687415",
+        "time": 1797987600043
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002991298",
+        "time": 1797991200042
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002755204",
+        "time": 1797994800023
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000118791",
+        "premium": "-0.0004049668",
+        "time": 1797998400022
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003693611",
+        "time": 1798002000001
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003513516",
+        "time": 1798005600012
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003425461",
+        "time": 1798009200029
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000108667",
+        "premium": "-0.0004130665",
+        "time": 1798012800009
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003230555",
+        "time": 1798016400043
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003604963",
+        "time": 1798020000004
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003446582",
+        "time": 1798023600011
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003485858",
+        "time": 1798027200112
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000033547",
+        "premium": "-0.0005268373",
+        "time": 1798030800043
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000011294",
+        "premium": "-0.000490965",
+        "time": 1798034400062
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000043295",
+        "premium": "-0.0004653637",
+        "time": 1798038000052
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000073418",
+        "premium": "-0.000558734",
+        "time": 1798041600006
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000167136",
+        "premium": "-0.0006337086",
+        "time": 1798045200008
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000145433",
+        "premium": "-0.000616346",
+        "time": 1798048800062
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000393075",
+        "time": 1798052400059
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001971684",
+        "time": 1798056000055
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002105737",
+        "time": 1798059600063
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003229563",
+        "time": 1798063200039
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000341085",
+        "time": 1798066800032
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003717343",
+        "time": 1798070400073
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000063435",
+        "premium": "-0.0004492524",
+        "time": 1798074000042
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000009875",
+        "premium": "-0.0004921001",
+        "time": 1798077600023
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003418143",
+        "time": 1798081200053
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000070281",
+        "premium": "-0.0004437754",
+        "time": 1798084800063
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000084095",
+        "premium": "-0.0004327244",
+        "time": 1798088400026
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003958139",
+        "time": 1798092000104
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000070184",
+        "premium": "-0.0004438527",
+        "time": 1798095600067
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.00000198",
+        "premium": "-0.0004841602",
+        "time": 1798099200006
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003193988",
+        "time": 1798102800051
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003459077",
+        "time": 1798106400010
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000123076",
+        "premium": "-0.0004015393",
+        "time": 1798110000048
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000111721",
+        "premium": "-0.0004106231",
+        "time": 1798113600031
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003877615",
+        "time": 1798117200003
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003491211",
+        "time": 1798120800042
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003670901",
+        "time": 1798124400016
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000091669",
+        "premium": "-0.0004266651",
+        "time": 1798128000058
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.000000299",
+        "premium": "-0.0005023919",
+        "time": 1798131600007
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003635964",
+        "time": 1798135200025
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.000001354",
+        "premium": "-0.0005108324",
+        "time": 1798138800003
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000194313",
+        "premium": "-0.0006554503",
+        "time": 1798142400029
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000149219",
+        "premium": "-0.0006193755",
+        "time": 1798146000046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000122059",
+        "premium": "-0.0005976475",
+        "time": 1798149600024
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000090951",
+        "premium": "-0.0004272395",
+        "time": 1798153200014
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000097286",
+        "premium": "-0.0004221715",
+        "time": 1798156800060
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003516146",
+        "time": 1798160400057
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002926624",
+        "time": 1798164000018
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "0.0000234704",
+        "time": 1798167600021
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000114315",
+        "time": 1798171200002
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001945133",
+        "time": 1798174800069
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002410621",
+        "time": 1798178400036
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002374013",
+        "time": 1798182000056
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002466403",
+        "time": 1798185600054
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003715345",
+        "time": 1798189200083
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003416777",
+        "time": 1798192800007
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003617629",
+        "time": 1798196400044
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000117244",
+        "premium": "-0.0004062048",
+        "time": 1798200000023
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000056511",
+        "premium": "-0.000454791",
+        "time": 1798203600019
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000185885",
+        "premium": "-0.000648708",
+        "time": 1798207200024
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000111769",
+        "premium": "-0.0004105851",
+        "time": 1798210800035
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000103091",
+        "premium": "-0.0004175275",
+        "time": 1798214400011
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000013549",
+        "premium": "-0.000489161",
+        "time": 1798218000020
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000054681",
+        "premium": "-0.0005437451",
+        "time": 1798221600055
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000006982",
+        "premium": "-0.0004944142",
+        "time": 1798225200011
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000046458",
+        "premium": "-0.0005371667",
+        "time": 1798228800040
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000149991",
+        "premium": "-0.0006199926",
+        "time": 1798232400007
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000018036",
+        "premium": "-0.0005144292",
+        "time": 1798236000026
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001717568",
+        "time": 1798239600037
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001408458",
+        "time": 1798243200002
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002476615",
+        "time": 1798246800089
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003248269",
+        "time": 1798250400063
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003289619",
+        "time": 1798254000028
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000044714",
+        "premium": "-0.0004642285",
+        "time": 1798257600003
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000248693",
+        "premium": "-0.0006989545",
+        "time": 1798261200109
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000235204",
+        "premium": "-0.0006881632",
+        "time": 1798264800029
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000199902",
+        "premium": "-0.0006599212",
+        "time": 1798268400036
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000155724",
+        "premium": "-0.0006245791",
+        "time": 1798272000058
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.000004457",
+        "premium": "-0.0005356563",
+        "time": 1798275600082
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000027475",
+        "premium": "-0.0005219801",
+        "time": 1798279200066
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000004094",
+        "premium": "-0.0004967252",
+        "time": 1798282800053
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003271629",
+        "time": 1798286400050
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002848299",
+        "time": 1798290000039
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001318987",
+        "time": 1798293600008
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001848375",
+        "time": 1798297200056
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000072992",
+        "premium": "-0.0004416068",
+        "time": 1798300800025
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000023322",
+        "premium": "-0.0004813423",
+        "time": 1798304400096
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000005949",
+        "premium": "-0.0004952408",
+        "time": 1798308000028
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000119347",
+        "premium": "-0.0004045223",
+        "time": 1798311600087
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003299005",
+        "time": 1798315200079
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000066839",
+        "premium": "-0.000446529",
+        "time": 1798318800054
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000183366",
+        "premium": "-0.0006466929",
+        "time": 1798322400007
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000196351",
+        "premium": "-0.0006570809",
+        "time": 1798326000058
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000175155",
+        "premium": "-0.0006401238",
+        "time": 1798329600058
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000199079",
+        "premium": "-0.0006592632",
+        "time": 1798333200028
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000100796",
+        "premium": "-0.0005806366",
+        "time": 1798336800132
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000150021",
+        "premium": "-0.0006200168",
+        "time": 1798340400017
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000106995",
+        "premium": "-0.0004144039",
+        "time": 1798344000017
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003611554",
+        "time": 1798347600028
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000007171",
+        "premium": "-0.0004942631",
+        "time": 1798351200055
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003834075",
+        "time": 1798354800026
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003638972",
+        "time": 1798358400085
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003461643",
+        "time": 1798362000003
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003605819",
+        "time": 1798365600037
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000117559",
+        "premium": "-0.0004059526",
+        "time": 1798369200022
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000114167",
+        "premium": "-0.0004086664",
+        "time": 1798372800082
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000081958",
+        "premium": "-0.0004344338",
+        "time": 1798376400118
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000099384",
+        "premium": "-0.0004204924",
+        "time": 1798380000062
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003167392",
+        "time": 1798383600013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003156782",
+        "time": 1798387200004
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000100286",
+        "premium": "-0.0004197712",
+        "time": 1798390800041
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003992417",
+        "time": 1798394400016
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003981811",
+        "time": 1798398000017
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000083317",
+        "premium": "-0.0004333468",
+        "time": 1798401600089
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000084746",
+        "premium": "-0.0004322031",
+        "time": 1798405200113
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003719989",
+        "time": 1798408800046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000117671",
+        "premium": "-0.0004058632",
+        "time": 1798412400050
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000185074",
+        "premium": "-0.0006480595",
+        "time": 1798416000040
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000157786",
+        "premium": "-0.0006262288",
+        "time": 1798419600002
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000119994",
+        "premium": "-0.0005959951",
+        "time": 1798423200064
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000110619",
+        "premium": "-0.0005884956",
+        "time": 1798426800043
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000084089",
+        "premium": "-0.0005672712",
+        "time": 1798430400035
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000090882",
+        "premium": "-0.0005727056",
+        "time": 1798434000030
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000144225",
+        "premium": "-0.0006153801",
+        "time": 1798437600027
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000093032",
+        "premium": "-0.0005744254",
+        "time": 1798441200047
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000128265",
+        "premium": "-0.0006026123",
+        "time": 1798444800106
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000064768",
+        "premium": "-0.0005518142",
+        "time": 1798448400037
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.000008056",
+        "premium": "-0.000564448",
+        "time": 1798452000046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000033699",
+        "premium": "-0.0005269592",
+        "time": 1798455600053
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000028613",
+        "premium": "-0.0005228906",
+        "time": 1798459200005
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000009163",
+        "premium": "-0.0005073305",
+        "time": 1798462800063
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000069021",
+        "premium": "-0.0004447835",
+        "time": 1798466400040
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000069442",
+        "premium": "-0.0004444468",
+        "time": 1798470000006
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003586671",
+        "time": 1798473600081
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000112995",
+        "premium": "-0.0004096042",
+        "time": 1798477200002
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003642951",
+        "time": 1798480800013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000054499",
+        "premium": "-0.0004564007",
+        "time": 1798484400031
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000004109",
+        "premium": "-0.0004671278",
+        "time": 1798488000046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003682262",
+        "time": 1798491600046
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003829706",
+        "time": 1798495200013
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003974204",
+        "time": 1798498800042
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000106105",
+        "premium": "-0.0004151162",
+        "time": 1798502400051
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000087423",
+        "premium": "-0.0004300619",
+        "time": 1798506000081
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000058593",
+        "premium": "-0.0004531258",
+        "time": 1798509600035
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "-0.0000047462",
+        "premium": "-0.0005379693",
+        "time": 1798513200019
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000037257",
+        "premium": "-0.0004701943",
+        "time": 1798516800012
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.000007145",
+        "premium": "-0.0004428404",
+        "time": 1798520400094
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003901512",
+        "time": 1798524000014
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003753605",
+        "time": 1798527600018
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.00000614",
+        "premium": "-0.0004508798",
+        "time": 1798531200032
+      },
+      {
+        "coin": "SOL",
+        "fundingRate": "0.0000060787",
+        "premium": "-0.0004513706",
+        "time": 1798534800002
+      }
+    ],
+    "meta": {
+      "pages": 2,
+      "n_rows": 720,
+      "start_ms": 1795943714553,
+      "end_ms": 1798535714553,
+      "first_time": 1795946400032,
+      "last_time": 1798534800002,
+      "hit_hard_cap": false,
+      "stalled": false,
+      "page_size": 500
+    }
+  }
+}

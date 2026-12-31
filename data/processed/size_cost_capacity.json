@@ -1,0 +1,225 @@
+{
+  "tvl": 140059904.065118,
+  "max_distributable": 7606959.481467,
+  "dilution": [
+    {
+      "extra": 0,
+      "tvl": 140059904.065118,
+      "dollar_pnl_year": 9151137.161491118,
+      "apr": 0.0653373085079116
+    },
+    {
+      "extra": 1000000,
+      "tvl": 141059904.065118,
+      "dollar_pnl_year": 9180132.530191118,
+      "apr": 0.06507967371049153
+    },
+    {
+      "extra": 10000000,
+      "tvl": 150059904.065118,
+      "dollar_pnl_year": 9441090.84849112,
+      "apr": 0.06291547970332027
+    }
+  ],
+  "concentration": {
+    "n_listed": 100,
+    "top1_share": 0.022127434019746133,
+    "top5_share": 0.09387919198905864,
+    "top10_share": 0.16396110227312552,
+    "hhi": 0.005374140322849008,
+    "listed_share": 0.5907850585367129
+  },
+  "carry": [
+    {
+      "coin": "BTC",
+      "hl_trailing_apr": 0.08013239686666669,
+      "bn_trailing_apr": 0.04509691799999999,
+      "hl_snapshot_apr": 0.10950000000000001,
+      "bn_snapshot_apr": 0.0381498,
+      "bn_interval_h": 8.0
+    },
+    {
+      "coin": "ETH",
+      "hl_trailing_apr": 0.06827506770000001,
+      "bn_trailing_apr": 0.043176506999999996,
+      "hl_snapshot_apr": 0.10950000000000001,
+      "bn_snapshot_apr": 0.09487079999999999,
+      "bn_interval_h": 8.0
+    },
+    {
+      "coin": "SOL",
+      "hl_trailing_apr": 0.04749288871666667,
+      "bn_trailing_apr": 0.042387340499999995,
+      "hl_snapshot_apr": 0.10950000000000001,
+      "bn_snapshot_apr": 0.10950000000000001,
+      "bn_interval_h": 8.0
+    }
+  ],
+  "costs": [
+    {
+      "venue": "HL",
+      "coin": "BTC",
+      "size": 1000000,
+      "filled": true,
+      "impact_rt": 0.0005210902980593568,
+      "fee_rt": 0.0023,
+      "cost_rt": 0.0028210902980593568,
+      "spot_entry_source": "l2Book nSigFigs=3, 20 aggregated levels",
+      "perp_entry_source": "l2Book 20 levels",
+      "spot_entry_book_ntl": 4259285.412,
+      "perp_entry_book_ntl": 3609608.6574000004
+    },
+    {
+      "venue": "HL",
+      "coin": "BTC",
+      "size": 10000000,
+      "filled": false,
+      "impact_rt": 0.017288168095882628,
+      "fee_rt": 0.0023,
+      "cost_rt": 0.019588168095882628,
+      "spot_entry_source": "l2Book nSigFigs=3, 20 aggregated levels",
+      "perp_entry_source": "l2Book nSigFigs=3, 20 aggregated levels",
+      "spot_entry_book_ntl": 4259285.412,
+      "perp_entry_book_ntl": 230865477.622
+    },
+    {
+      "venue": "HL",
+      "coin": "ETH",
+      "size": 1000000,
+      "filled": true,
+      "impact_rt": 0.014836470348022934,
+      "fee_rt": 0.0023,
+      "cost_rt": 0.017136470348022934,
+      "spot_entry_source": "l2Book nSigFigs=3, 20 aggregated levels",
+      "perp_entry_source": "l2Book 20 levels",
+      "spot_entry_book_ntl": 6108397.662000002,
+      "perp_entry_book_ntl": 6295673.5095999995
+    },
+    {
+      "venue": "HL",
+      "coin": "ETH",
+      "size": 10000000,
+      "filled": false,
+      "impact_rt": 0.06969664209467585,
+      "fee_rt": 0.0023,
+      "cost_rt": 0.07199664209467585,
+      "spot_entry_source": "l2Book nSigFigs=3, 20 aggregated levels",
+      "perp_entry_source": "l2Book nSigFigs=3, 20 aggregated levels",
+      "spot_entry_book_ntl": 6108397.662000002,
+      "perp_entry_book_ntl": 142410171.316
+    },
+    {
+      "venue": "HL",
+      "coin": "SOL",
+      "size": 1000000,
+      "filled": false,
+      "impact_rt": 0.02271941839765934,
+      "fee_rt": 0.0023,
+      "cost_rt": 0.02501941839765934,
+      "spot_entry_source": "l2Book nSigFigs=3, 20 aggregated levels",
+      "perp_entry_source": "l2Book nSigFigs=3, 20 aggregated levels",
+      "spot_entry_book_ntl": 743786.2397000002,
+      "perp_entry_book_ntl": 39670301.532
+    },
+    {
+      "venue": "HL",
+      "coin": "SOL",
+      "size": 10000000,
+      "filled": false,
+      "impact_rt": 0.026948299074998072,
+      "fee_rt": 0.0023,
+      "cost_rt": 0.029248299074998072,
+      "spot_entry_source": "l2Book nSigFigs=3, 20 aggregated levels",
+      "perp_entry_source": "l2Book nSigFigs=3, 20 aggregated levels",
+      "spot_entry_book_ntl": 743786.2397000002,
+      "perp_entry_book_ntl": 39670301.532
+    },
+    {
+      "venue": "Binance",
+      "coin": "BTC",
+      "size": 1000000,
+      "filled": true,
+      "impact_rt": 0.00045513794774654226,
+      "fee_rt": 0.003,
+      "cost_rt": 0.0034551379477465423,
+      "spot_entry_source": "binance spot depth 1000",
+      "perp_entry_source": "binance perp depth 1000",
+      "spot_entry_book_ntl": 10611021.796296634,
+      "perp_entry_book_ntl": 25690325.258600015
+    },
+    {
+      "venue": "Binance",
+      "coin": "BTC",
+      "size": 10000000,
+      "filled": true,
+      "impact_rt": 0.004507227732715613,
+      "fee_rt": 0.003,
+      "cost_rt": 0.007507227732715613,
+      "spot_entry_source": "binance spot depth 1000",
+      "perp_entry_source": "binance perp depth 1000",
+      "spot_entry_book_ntl": 10611021.796296634,
+      "perp_entry_book_ntl": 25690325.258600015
+    },
+    {
+      "venue": "Binance",
+      "coin": "ETH",
+      "size": 1000000,
+      "filled": true,
+      "impact_rt": 0.0009872905470891258,
+      "fee_rt": 0.003,
+      "cost_rt": 0.003987290547089126,
+      "spot_entry_source": "binance spot depth 1000",
+      "perp_entry_source": "binance perp depth 1000",
+      "spot_entry_book_ntl": 7447679.555135986,
+      "perp_entry_book_ntl": 39710850.62954998
+    },
+    {
+      "venue": "Binance",
+      "coin": "ETH",
+      "size": 10000000,
+      "filled": false,
+      "impact_rt": 0.009255246639460646,
+      "fee_rt": 0.003,
+      "cost_rt": 0.012255246639460645,
+      "spot_entry_source": "binance spot depth 1000",
+      "perp_entry_source": "binance perp depth 1000",
+      "spot_entry_book_ntl": 7447679.555135986,
+      "perp_entry_book_ntl": 39710850.62954998
+    },
+    {
+      "venue": "Binance",
+      "coin": "SOL",
+      "size": 1000000,
+      "filled": true,
+      "impact_rt": 0.0024499912241293664,
+      "fee_rt": 0.003,
+      "cost_rt": 0.0054499912241293665,
+      "spot_entry_source": "binance spot depth 1000",
+      "perp_entry_source": "binance perp depth 1000",
+      "spot_entry_book_ntl": 11356819.689950006,
+      "perp_entry_book_ntl": 86993983.7576999
+    },
+    {
+      "venue": "Binance",
+      "coin": "SOL",
+      "size": 10000000,
+      "filled": true,
+      "impact_rt": 0.11909348379285767,
+      "fee_rt": 0.003,
+      "cost_rt": 0.12209348379285767,
+      "spot_entry_source": "binance spot depth 1000",
+      "perp_entry_source": "binance perp depth 1000",
+      "spot_entry_book_ntl": 11356819.689950006,
+      "perp_entry_book_ntl": 86993983.7576999
+    }
+  ],
+  "susde_apy": 4.76821,
+  "susde_apy_mean_30d": 5.18867,
+  "susde_pool": "66985a81-9c51-46ca-9977-42b4fe7bc6df",
+  "susde_pool_meta": "7 days unstaking",
+  "aave_eth_usdc_apy": 3.51569,
+  "aave_arb_usdc_apy": 3.20586,
+  "largest_parent_withdrawal": 4000000.0,
+  "earn_rate": 0.0289953687,
+  "base_apr_30d": 0.0653373085079116
+}

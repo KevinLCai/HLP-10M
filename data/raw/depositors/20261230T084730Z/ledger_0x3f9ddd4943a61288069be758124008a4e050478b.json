@@ -1,0 +1,130 @@
+{
+  "pulled_at_utc": "2026-12-30T08:53:35Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "userNonFundingLedgerUpdates",
+    "user": "0x3f9ddd4943a61288069be758124008a4e050478b",
+    "startTime": 0,
+    "endTime": 1798620450106
+  },
+  "response": {
+    "rows": [
+      {
+        "time": 1789970591405,
+        "hash": "0x941c788f1b5b4c9b95960444de81510000579074b65e6b6d37e523e1da5f2686",
+        "delta": {
+          "type": "send",
+          "user": "0x6b9e773128f453f5c2c60935ee2de2cbc5390a24",
+          "destination": "0x3f9ddd4943a61288069be758124008a4e050478b",
+          "sourceDex": "spot",
+          "destinationDex": "",
+          "token": "USDC",
+          "amount": "628256.6",
+          "usdcValue": "628256.6",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": 3466259,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1791269829041,
+        "hash": "0x53bb5de3cc774d6c55350445f30eb501ee0075c9677a6c3ef78409368b7b2756",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "673716.720095"
+        }
+      },
+      {
+        "time": 1794923448311,
+        "hash": "0x7b44bb550460da097cbe0448feec030202bf003a9f63f8db1f0d66a7c364b3f4",
+        "delta": {
+          "type": "vaultWithdraw",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "user": "0x3f9ddd4943a61288069be758124008a4e050478b",
+          "requestedUsd": "300000.0",
+          "commission": "0.0",
+          "closingCost": "0.0",
+          "basis": "295216.011786",
+          "netWithdrawnUsd": "300000.0"
+        }
+      },
+      {
+        "time": 1794925141285,
+        "hash": "0xed125c36ea5dffc0ee8c0448ff4874020181001c85511e9290db0789a951d9ab",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0x1e37a337ed460039d1b15bd3bc489de789768d5e",
+          "usdc": "300000.0"
+        }
+      },
+      {
+        "time": 1795017860217,
+        "hash": "0x13f76e20938933b0157104491315e002027000062e8c5282b7c01973528d0d9a",
+        "delta": {
+          "type": "vaultWithdraw",
+          "vault": "0x1e37a337ed460039d1b15bd3bc489de789768d5e",
+          "user": "0x3f9ddd4943a61288069be758124008a4e050478b",
+          "requestedUsd": "291102.282123",
+          "commission": "0.0",
+          "closingCost": "0.0",
+          "basis": "299999.999999",
+          "netWithdrawnUsd": "291102.282123"
+        }
+      },
+      {
+        "time": 1795017883433,
+        "hash": "0x6e95f52fd2c3b49c700f04491317230202f500156dc6d36e125ea08291c78e87",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "291102.282123"
+        }
+      },
+      {
+        "time": 1798401556863,
+        "hash": "0xecad8905e339d689ee27044be7d9f501fa00a0eb7e3cf55b90763458a23db074",
+        "delta": {
+          "type": "vaultWithdraw",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "user": "0x3f9ddd4943a61288069be758124008a4e050478b",
+          "requestedUsd": "123000.0",
+          "commission": "0.0",
+          "closingCost": "0.0",
+          "basis": "120984.477917",
+          "netWithdrawnUsd": "123000.0"
+        }
+      },
+      {
+        "time": 1798401600788,
+        "hash": "0x3d486ee2c9b375c73ec2044be7dc4b02017400c864b69499e1111a3588b74fb1",
+        "delta": {
+          "type": "send",
+          "user": "0x3f9ddd4943a61288069be758124008a4e050478b",
+          "destination": "0x2000000000000000000000000000000000000000",
+          "sourceDex": "spot",
+          "destinationDex": "spot",
+          "token": "USDC",
+          "amount": "122998.998593",
+          "usdcValue": "122998.998593",
+          "fee": "1.001406",
+          "nativeTokenFee": "0.0",
+          "nonce": 1798401569373,
+          "feeToken": "USDC"
+        }
+      }
+    ],
+    "meta": {
+      "pages": 1,
+      "n_rows": 8,
+      "start_ms": 0,
+      "end_ms": 1798620450106,
+      "first_time": 1789970591405,
+      "last_time": 1798401600788,
+      "hit_hard_cap": false,
+      "stalled": false,
+      "page_size": 500
+    }
+  }
+}

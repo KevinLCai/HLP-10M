@@ -1,0 +1,80 @@
+{
+  "pulled_at_utc": "2026-12-30T08:52:38Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "userNonFundingLedgerUpdates",
+    "user": "0xddbd0add629af9511df80e35a528a41f10f130cd",
+    "startTime": 0,
+    "endTime": 1798620450106
+  },
+  "response": {
+    "rows": [
+      {
+        "time": 1758559629972,
+        "hash": "0x5a828535af3a97aa174b67771cb459e99622264f7bea8ca47a662544d5dc8b30",
+        "delta": {
+          "type": "deposit",
+          "usdc": "700559.98"
+        }
+      },
+      {
+        "time": 1758559653676,
+        "hash": "0x917f5f9c3a162b3592f9042c0dee5f0203060081d5194a0735480aeef91a0520",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "700559.98"
+        }
+      },
+      {
+        "time": 1772883015123,
+        "hash": "0x626e52ac01a4320463e804369af3c002044200919ca750d60636fdfec0a80bef",
+        "delta": {
+          "type": "vaultWithdraw",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "user": "0xddbd0add629af9511df80e35a528a41f10f130cd",
+          "requestedUsd": "90.0",
+          "commission": "0.0",
+          "closingCost": "0.0",
+          "basis": "75.536078",
+          "netWithdrawnUsd": "90.0"
+        }
+      },
+      {
+        "time": 1772883017295,
+        "hash": "0xd2057848f42b5d7bd37f04369af3d902016d002e8f2e7c4d75ce239bb32f3766",
+        "delta": {
+          "type": "vaultWithdraw",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "user": "0xddbd0add629af9511df80e35a528a41f10f130cd",
+          "requestedUsd": "90.0",
+          "commission": "0.0",
+          "closingCost": "0.0",
+          "basis": "75.536078",
+          "netWithdrawnUsd": "90.0"
+        }
+      },
+      {
+        "time": 1772883312280,
+        "hash": "0xba3108eaf4a66f8f0f8c4bc7ed68b18cb4ac292cf6edf06c7a92c095b64094a9",
+        "delta": {
+          "type": "withdraw",
+          "usdc": "179.0",
+          "nonce": 1772883053609000,
+          "fee": "1.0"
+        }
+      }
+    ],
+    "meta": {
+      "pages": 1,
+      "n_rows": 5,
+      "start_ms": 0,
+      "end_ms": 1798620450106,
+      "first_time": 1758559629972,
+      "last_time": 1772883312280,
+      "hit_hard_cap": false,
+      "stalled": false,
+      "page_size": 500
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "pulled_at_utc": "2026-12-30T08:56:34Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "userVaultEquities",
+    "user": "0x7dacca323e44f168494c779bb5e7483c468ef410"
+  },
+  "response": [
+    {
+      "vaultAddress": "0x4188e635ec9e5ca46791bc1c425f0cd9c0a8188a",
+      "equity": "0.000002",
+      "lockedUntilTimestamp": 1712495005761
+    },
+    {
+      "vaultAddress": "0x4a0aee02132a411cfcf79a486f0e2d7c5152e94a",
+      "equity": "3.78677",
+      "lockedUntilTimestamp": 1712494646599
+    },
+    {
+      "vaultAddress": "0x8fc7c0442e582bca195978c5a4fdec2e7c5bb0f7",
+      "equity": "361102.428232",
+      "lockedUntilTimestamp": 1720860046994
+    },
+    {
+      "vaultAddress": "0xb44f54c16ef229a459c26e9dc2d00f80936f66c5",
+      "equity": "0.000004",
+      "lockedUntilTimestamp": 1712494909367
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "pulled_at_utc": "2026-12-30T08:50:42Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "spotClearinghouseState",
+    "user": "0xd87666833ba1b370ac77f609696267ea8f30a727"
+  },
+  "response": {
+    "balances": [
+      {
+        "coin": "USDC",
+        "token": 0,
+        "total": "0.00006619",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      },
+      {
+        "coin": "OMNIX",
+        "token": 53,
+        "total": "16041.0",
+        "hold": "0.0",
+        "entryNtl": "57.282411"
+      },
+      {
+        "coin": "HYPE",
+        "token": 150,
+        "total": "30718.2548127",
+        "hold": "0.0",
+        "entryNtl": "1148826.23621022"
+      },
+      {
+        "coin": "STAR",
+        "token": 154,
+        "total": "108.69495501",
+        "hold": "0.0",
+        "entryNtl": "0.01086949"
+      },
+      {
+        "coin": "LATINA",
+        "token": 223,
+        "total": "125000.0",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      },
+      {
+        "coin": "MAX",
+        "token": 734,
+        "total": "307182548.1269999743",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      }
+    ]
+  }
+}

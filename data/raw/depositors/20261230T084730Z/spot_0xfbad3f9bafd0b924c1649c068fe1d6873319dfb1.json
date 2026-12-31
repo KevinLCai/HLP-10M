@@ -1,0 +1,25 @@
+{
+  "pulled_at_utc": "2026-12-30T08:47:43Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "spotClearinghouseState",
+    "user": "0xfbad3f9bafd0b924c1649c068fe1d6873319dfb1"
+  },
+  "response": {
+    "balances": [
+      {
+        "coin": "USDC",
+        "token": 0,
+        "total": "0.001129",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      }
+    ],
+    "tokenToAvailableAfterMaintenance": [
+      [
+        0,
+        "0.001129"
+      ]
+    ]
+  }
+}

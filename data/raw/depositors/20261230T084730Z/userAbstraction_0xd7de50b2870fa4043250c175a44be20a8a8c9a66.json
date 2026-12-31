@@ -1,0 +1,9 @@
+{
+  "pulled_at_utc": "2026-12-30T08:47:38Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "userAbstraction",
+    "user": "0xd7de50b2870fa4043250c175a44be20a8a8c9a66"
+  },
+  "response": "unifiedAccount"
+}

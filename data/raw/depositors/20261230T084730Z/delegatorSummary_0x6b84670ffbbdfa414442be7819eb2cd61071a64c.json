@@ -1,0 +1,14 @@
+{
+  "pulled_at_utc": "2026-12-30T08:48:45Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "delegatorSummary",
+    "user": "0x6b84670ffbbdfa414442be7819eb2cd61071a64c"
+  },
+  "response": {
+    "delegated": "0.00000052",
+    "undelegated": "0.0",
+    "totalPendingWithdrawal": "0.0",
+    "nPendingWithdrawals": 0
+  }
+}

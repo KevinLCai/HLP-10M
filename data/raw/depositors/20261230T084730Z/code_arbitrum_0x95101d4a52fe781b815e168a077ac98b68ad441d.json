@@ -1,0 +1,18 @@
+{
+  "pulled_at_utc": "2026-12-30T08:49:35Z",
+  "source": "https://arb1.arbitrum.io/rpc",
+  "request": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "eth_getCode",
+    "params": [
+      "0x95101d4a52fe781b815e168a077ac98b68ad441d",
+      "latest"
+    ]
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": "0xef0100d3f5a9fe0402e9fbf690519ef4b9ac0b07fea54e"
+  }
+}

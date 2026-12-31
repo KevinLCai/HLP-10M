@@ -1,0 +1,61 @@
+{
+  "pulled_at_utc": "2026-12-30T08:51:51Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "userNonFundingLedgerUpdates",
+    "user": "0x4b94ddf643cd0e1ae993c5912e23c884a63b093b",
+    "startTime": 0,
+    "endTime": 1798620450106
+  },
+  "response": {
+    "rows": [
+      {
+        "time": 1791579892484,
+        "hash": "0x33621b2c7a912f3d34db044635345500009d331215944e0fd72ac67f39950927",
+        "delta": {
+          "type": "send",
+          "user": "0x6b9e773128f453f5c2c60935ee2de2cbc5390a24",
+          "destination": "0x4b94ddf643cd0e1ae993c5912e23c884a63b093b",
+          "sourceDex": "spot",
+          "destinationDex": "",
+          "token": "USDC",
+          "amount": "2155324.1000000001",
+          "usdcValue": "2155324.1000000001",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": 3997346,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1791579997093,
+        "hash": "0xb06f76ab575ed6fab1e904463539eb02013e0090f251f5cc543821fe1652b0e5",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "1000000.0"
+        }
+      },
+      {
+        "time": 1791580183521,
+        "hash": "0xdba7701706eda46cdd21044635446402018200fca1e0c33e7f701b69c5e17e57",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "1155324.1000000001"
+        }
+      }
+    ],
+    "meta": {
+      "pages": 1,
+      "n_rows": 3,
+      "start_ms": 0,
+      "end_ms": 1798620450106,
+      "first_time": 1791579892484,
+      "last_time": 1791580183521,
+      "hit_hard_cap": false,
+      "stalled": false,
+      "page_size": 500
+    }
+  }
+}

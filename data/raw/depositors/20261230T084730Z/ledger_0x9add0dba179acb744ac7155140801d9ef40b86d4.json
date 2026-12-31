@@ -1,0 +1,137 @@
+{
+  "pulled_at_utc": "2026-12-30T08:53:34Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "userNonFundingLedgerUpdates",
+    "user": "0x9add0dba179acb744ac7155140801d9ef40b86d4",
+    "startTime": 0,
+    "endTime": 1798620450106
+  },
+  "response": {
+    "rows": [
+      {
+        "time": 1755599806308,
+        "hash": "0xcf5e51ea855f2e76df1d54d5dff7fcb84861e154229766bc18d4bc7f18d73b13",
+        "delta": {
+          "type": "deposit",
+          "usdc": "250000.0"
+        }
+      },
+      {
+        "time": 1755599890333,
+        "hash": "0x164262df528e557f76140429d58d28020239005e40e5b4baf6790a140852e76a",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "250000.0"
+        }
+      },
+      {
+        "time": 1756294423610,
+        "hash": "0xa8f62a9a1a2e66dfe2ef496d3cc8db044daa97ced9cb96560510e2b1d17839e8",
+        "delta": {
+          "type": "deposit",
+          "usdc": "250000.0"
+        }
+      },
+      {
+        "time": 1756294441532,
+        "hash": "0xc97e72a5d5815ca5caf8042a5b7beb020219008b70847b776d471df894853690",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "250000.0"
+        }
+      },
+      {
+        "time": 1779373095158,
+        "hash": "0xeb812a953087cb255d8b306a1d5a8a05b7f7d0b0727ebd7bc51894df8539d351",
+        "delta": {
+          "type": "deposit",
+          "usdc": "2500.0"
+        }
+      },
+      {
+        "time": 1779374116679,
+        "hash": "0x2fa00237f2cdaffc379c8de5a6ade6c914f8363bee8f2a86ec0da5e01fe45fe9",
+        "delta": {
+          "type": "deposit",
+          "usdc": "71.0"
+        }
+      },
+      {
+        "time": 1780651739928,
+        "hash": "0x61d43fb9c9db9d9c4507e3a1dfdce0ba2dcb6833fc060fded3d0a5dc9545b450",
+        "delta": {
+          "type": "withdraw",
+          "usdc": "1507.636031",
+          "nonce": 1780651276473000,
+          "fee": "1.0"
+        }
+      },
+      {
+        "time": 1796653186382,
+        "hash": "0x2fe8bbb5835db7de3162044a71a9d1000023d39b1e50d6b0d3b16708425191c8",
+        "delta": {
+          "type": "spotTransfer",
+          "token": "HYPE",
+          "amount": "1.0",
+          "usdcValue": "58.593",
+          "user": "0x2222222222222222222222222222222222222222",
+          "destination": "0x9add0dba179acb744ac7155140801d9ef40b86d4",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": 6750312,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1796653324566,
+        "hash": "0xf470e12c3cea6707f5ea044a71b18502087d0011d7ed85da98398c7efbee40f2",
+        "delta": {
+          "type": "cStakingTransfer",
+          "token": "HYPE",
+          "amount": "1.0",
+          "isDeposit": true
+        }
+      },
+      {
+        "time": 1796653438413,
+        "hash": "0x37c46f9335e87c05393e044a71b7ae0000ff8778d0eb9ad7db8d1ae5f4ec55ef",
+        "delta": {
+          "type": "spotTransfer",
+          "token": "HYPE",
+          "amount": "15274.0",
+          "usdcValue": "894414.892",
+          "user": "0x2222222222222222222222222222222222222222",
+          "destination": "0x9add0dba179acb744ac7155140801d9ef40b86d4",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": 6750406,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1796653468302,
+        "hash": "0x914c488b11ff5b6792c6044a71b9430201c00070acf27a393514f3ddd0f33552",
+        "delta": {
+          "type": "cStakingTransfer",
+          "token": "HYPE",
+          "amount": "15274.0",
+          "isDeposit": true
+        }
+      }
+    ],
+    "meta": {
+      "pages": 1,
+      "n_rows": 11,
+      "start_ms": 0,
+      "end_ms": 1798620450106,
+      "first_time": 1755599806308,
+      "last_time": 1796653468302,
+      "hit_hard_cap": false,
+      "stalled": false,
+      "page_size": 500
+    }
+  }
+}

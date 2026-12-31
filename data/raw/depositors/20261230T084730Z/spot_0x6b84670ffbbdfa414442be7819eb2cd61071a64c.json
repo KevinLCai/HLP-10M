@@ -1,0 +1,88 @@
+{
+  "pulled_at_utc": "2026-12-30T08:48:45Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "spotClearinghouseState",
+    "user": "0x6b84670ffbbdfa414442be7819eb2cd61071a64c"
+  },
+  "response": {
+    "balances": [
+      {
+        "coin": "USDC",
+        "token": 0,
+        "total": "0.00000041",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      },
+      {
+        "coin": "MEOW",
+        "token": 61,
+        "total": "1316.978197",
+        "hold": "0.0",
+        "entryNtl": "0.07585794"
+      },
+      {
+        "coin": "PEAR",
+        "token": 71,
+        "total": "75.0795",
+        "hold": "0.0",
+        "entryNtl": "0.00750795"
+      },
+      {
+        "coin": "NEIRO",
+        "token": 78,
+        "total": "265.027838",
+        "hold": "0.0",
+        "entryNtl": "0.02682081"
+      },
+      {
+        "coin": "BERA",
+        "token": 80,
+        "total": "38.141208",
+        "hold": "0.0",
+        "entryNtl": "0.03766444"
+      },
+      {
+        "coin": "VAULT",
+        "token": 106,
+        "total": "55.44262404",
+        "hold": "0.0",
+        "entryNtl": "0.05544262"
+      },
+      {
+        "coin": "MUNCH",
+        "token": 146,
+        "total": "5774.95617",
+        "hold": "0.0",
+        "entryNtl": "0.02136733"
+      },
+      {
+        "coin": "HYPE",
+        "token": 150,
+        "total": "0.00238543",
+        "hold": "0.0",
+        "entryNtl": "0.085525"
+      },
+      {
+        "coin": "STAR",
+        "token": 154,
+        "total": "530.85632167",
+        "hold": "0.0",
+        "entryNtl": "0.05308563"
+      },
+      {
+        "coin": "HYENA",
+        "token": 168,
+        "total": "5.70653911",
+        "hold": "0.0",
+        "entryNtl": "0.04755259"
+      }
+    ],
+    "tokenToAvailableAfterMaintenance": [
+      [
+        0,
+        "0.00000041"
+      ]
+    ]
+  }
+}

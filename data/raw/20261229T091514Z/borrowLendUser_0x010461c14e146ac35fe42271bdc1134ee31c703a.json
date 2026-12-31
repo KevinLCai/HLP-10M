@@ -1,0 +1,13 @@
+{
+  "pulled_at_utc": "2026-12-29T09:15:22Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "borrowLendUserState",
+    "user": "0x010461c14e146ac35fe42271bdc1134ee31c703a"
+  },
+  "response": {
+    "tokenToState": [],
+    "health": "healthy",
+    "healthFactor": null
+  }
+}

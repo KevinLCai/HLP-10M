@@ -1,0 +1,4345 @@
+{
+  "pulled_at_utc": "2026-12-29T09:31:27Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "fundingHistory",
+    "coin": "ETH",
+    "startTime": 1795943714553,
+    "endTime": 1798535714553
+  },
+  "response": {
+    "rows": [
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000010349",
+        "premium": "-0.0004917205",
+        "time": 1795946400032
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000007392",
+        "premium": "-0.0005059137",
+        "time": 1795950000119
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000068816",
+        "premium": "-0.0004449471",
+        "time": 1795953600047
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000112349",
+        "premium": "-0.0004101206",
+        "time": 1795957200010
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003746322",
+        "time": 1795960800024
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003357389",
+        "time": 1795964400031
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002828083",
+        "time": 1795968000022
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002572235",
+        "time": 1795971600033
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003280302",
+        "time": 1795975200033
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003839568",
+        "time": 1795978800038
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003894371",
+        "time": 1795982400052
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003460068",
+        "time": 1795986000042
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000097725",
+        "premium": "-0.0004218202",
+        "time": 1795989600004
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000006444",
+        "premium": "-0.0005051552",
+        "time": 1795993200051
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000102198",
+        "premium": "-0.0004182419",
+        "time": 1795996800055
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000108102",
+        "premium": "-0.0004135184",
+        "time": 1796000400038
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000121059",
+        "premium": "-0.0004031529",
+        "time": 1796004000035
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003273307",
+        "time": 1796007600006
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002142927",
+        "time": 1796011200018
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001894735",
+        "time": 1796014800060
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001797805",
+        "time": 1796018400048
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001792398",
+        "time": 1796022000035
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002518161",
+        "time": 1796025600013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002564871",
+        "time": 1796029200031
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002829729",
+        "time": 1796032800009
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000292924",
+        "time": 1796036400059
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003173129",
+        "time": 1796040000072
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003049794",
+        "time": 1796043600034
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002821313",
+        "time": 1796047200020
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003439633",
+        "time": 1796050800028
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002635425",
+        "time": 1796054400022
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001951345",
+        "time": 1796058000016
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002621724",
+        "time": 1796061600046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003535176",
+        "time": 1796065200013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003657517",
+        "time": 1796068800051
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002909715",
+        "time": 1796072400015
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002163735",
+        "time": 1796076000062
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003182887",
+        "time": 1796079600039
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003126728",
+        "time": 1796083200007
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002980269",
+        "time": 1796086800115
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003256538",
+        "time": 1796090400017
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003325806",
+        "time": 1796094000033
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000018037",
+        "premium": "-0.0004855701",
+        "time": 1796097600050
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000034123",
+        "premium": "-0.0004727013",
+        "time": 1796101200007
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000001855",
+        "premium": "-0.0004851598",
+        "time": 1796104800054
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003393719",
+        "time": 1796108400012
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002146205",
+        "time": 1796112000046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002166301",
+        "time": 1796115600047
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002498868",
+        "time": 1796119200055
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000253482",
+        "time": 1796122800025
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001602836",
+        "time": 1796126400038
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002244979",
+        "time": 1796130000078
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002158264",
+        "time": 1796133600038
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002756843",
+        "time": 1796137200023
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002419506",
+        "time": 1796140800056
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003565312",
+        "time": 1796144400054
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000116749",
+        "premium": "-0.000406601",
+        "time": 1796148000050
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000052579",
+        "premium": "-0.0004579371",
+        "time": 1796151600002
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003016796",
+        "time": 1796155200003
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000026006",
+        "premium": "-0.0004791953",
+        "time": 1796158800022
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000022835",
+        "premium": "-0.0004817318",
+        "time": 1796162400024
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000034388",
+        "premium": "-0.0005275108",
+        "time": 1796166000061
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000053365",
+        "premium": "-0.0005426916",
+        "time": 1796169600013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000001936",
+        "premium": "-0.0004845118",
+        "time": 1796173200059
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000005198",
+        "premium": "-0.0004958418",
+        "time": 1796176800028
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000008459",
+        "premium": "-0.0004932327",
+        "time": 1796180400065
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000018601",
+        "premium": "-0.0005148806",
+        "time": 1796184000058
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000050857",
+        "premium": "-0.0004593144",
+        "time": 1796187600059
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000030255",
+        "premium": "-0.0005242039",
+        "time": 1796191200032
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000029032",
+        "premium": "-0.0004767744",
+        "time": 1796194800047
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000064953",
+        "premium": "-0.0004480374",
+        "time": 1796198400005
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002928482",
+        "time": 1796202000000
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.000003168",
+        "premium": "-0.0005253436",
+        "time": 1796205600043
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000052965",
+        "premium": "-0.0004576283",
+        "time": 1796209200028
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002868408",
+        "time": 1796212800042
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003593241",
+        "time": 1796216400040
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000083862",
+        "premium": "-0.0004329107",
+        "time": 1796220000051
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000029188",
+        "premium": "-0.0005233507",
+        "time": 1796223600048
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000005217",
+        "premium": "-0.0004958266",
+        "time": 1796227200010
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000034432",
+        "premium": "-0.0004724542",
+        "time": 1796230800053
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000048877",
+        "premium": "-0.0004608986",
+        "time": 1796234400111
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000006979",
+        "premium": "-0.000444168",
+        "time": 1796238000026
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.00027993",
+        "time": 1796241600017
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002885083",
+        "time": 1796245200017
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000001709",
+        "premium": "-0.0004863277",
+        "time": 1796248800044
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000034105",
+        "premium": "-0.0004727162",
+        "time": 1796252400062
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000001908",
+        "premium": "-0.0004847361",
+        "time": 1796256000037
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000079896",
+        "premium": "-0.0004360828",
+        "time": 1796259600005
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003018926",
+        "time": 1796263200003
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002771149",
+        "time": 1796266800063
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002205378",
+        "time": 1796270400027
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003543407",
+        "time": 1796274000032
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000039871",
+        "premium": "-0.0004681029",
+        "time": 1796277600093
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002139208",
+        "time": 1796281200012
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001652101",
+        "time": 1796284800003
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000992037",
+        "time": 1796288400003
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002057758",
+        "time": 1796292000058
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002005618",
+        "time": 1796295600116
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000264884",
+        "time": 1796299200062
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003055552",
+        "time": 1796302800011
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001530637",
+        "time": 1796306400008
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001999607",
+        "time": 1796310000061
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001596886",
+        "time": 1796313600041
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.00017422",
+        "time": 1796317200013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001597095",
+        "time": 1796320800064
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001356923",
+        "time": 1796324400043
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002171111",
+        "time": 1796328000022
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000859941",
+        "time": 1796331600000
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000971503",
+        "time": 1796335200115
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000344686",
+        "time": 1796338800012
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001444502",
+        "time": 1796342400027
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000964418",
+        "time": 1796346000046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000145435",
+        "time": 1796349600057
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000954401",
+        "time": 1796353200061
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001440685",
+        "time": 1796356800086
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001648002",
+        "time": 1796360400005
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001824379",
+        "time": 1796364000118
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002485203",
+        "time": 1796367600046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002695588",
+        "time": 1796371200019
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000330609",
+        "time": 1796374800046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002882146",
+        "time": 1796378400046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001760899",
+        "time": 1796382000015
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000145318",
+        "time": 1796385600018
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000812714",
+        "time": 1796389200057
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001010427",
+        "time": 1796392800036
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001593283",
+        "time": 1796396400031
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002197039",
+        "time": 1796400000005
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001571001",
+        "time": 1796403600018
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001874405",
+        "time": 1796407200013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000156887",
+        "time": 1796410800050
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000048625",
+        "time": 1796414400011
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000161693",
+        "time": 1796418000051
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002492887",
+        "time": 1796421600015
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000009305",
+        "premium": "-0.000492556",
+        "time": 1796425200025
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001433535",
+        "time": 1796428800022
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003398379",
+        "time": 1796432400012
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001558698",
+        "time": 1796436000057
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001088655",
+        "time": 1796439600071
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001635509",
+        "time": 1796443200012
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000319914",
+        "time": 1796446800053
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002482254",
+        "time": 1796450400016
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002665853",
+        "time": 1796454000006
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003025301",
+        "time": 1796457600074
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002882678",
+        "time": 1796461200009
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002811108",
+        "time": 1796464800014
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003605809",
+        "time": 1796468400077
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002716376",
+        "time": 1796472000084
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003848875",
+        "time": 1796475600024
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003516375",
+        "time": 1796479200049
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003110312",
+        "time": 1796482800108
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003459633",
+        "time": 1796486400016
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002147936",
+        "time": 1796490000059
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.00005435",
+        "time": 1796493600018
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002825564",
+        "time": 1796497200015
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003262248",
+        "time": 1796500800039
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003181762",
+        "time": 1796504400055
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002890096",
+        "time": 1796508000002
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003829198",
+        "time": 1796511600036
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000082932",
+        "premium": "-0.0004336544",
+        "time": 1796515200058
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003685746",
+        "time": 1796518800017
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003919384",
+        "time": 1796522400035
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003461656",
+        "time": 1796526000082
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000108565",
+        "premium": "-0.0004131483",
+        "time": 1796529600051
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003518073",
+        "time": 1796533200005
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003618923",
+        "time": 1796536800007
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000094059",
+        "premium": "-0.0004247531",
+        "time": 1796540400025
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003984508",
+        "time": 1796544000007
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002929562",
+        "time": 1796547600094
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000074247",
+        "premium": "-0.0004406027",
+        "time": 1796551200065
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003936057",
+        "time": 1796554800031
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002539483",
+        "time": 1796558400027
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002313467",
+        "time": 1796562000047
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000084533",
+        "premium": "-0.0004323735",
+        "time": 1796565600022
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003932365",
+        "time": 1796569200029
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003827553",
+        "time": 1796572800014
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002974336",
+        "time": 1796576400064
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000008345",
+        "premium": "-0.0005066762",
+        "time": 1796580000009
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.000000036",
+        "premium": "-0.0005002881",
+        "time": 1796583600046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000003535",
+        "premium": "-0.0005028279",
+        "time": 1796587200016
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.000005531",
+        "premium": "-0.0005442478",
+        "time": 1796590800003
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.000019328",
+        "premium": "-0.0006546237",
+        "time": 1796594400072
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.000010002",
+        "premium": "-0.0005800163",
+        "time": 1796598000052
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000072925",
+        "premium": "-0.0004416596",
+        "time": 1796601600004
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000067736",
+        "premium": "-0.0004458111",
+        "time": 1796605200052
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000072175",
+        "premium": "-0.0004422598",
+        "time": 1796608800073
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000124573",
+        "premium": "-0.0004003418",
+        "time": 1796612400055
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000066801",
+        "premium": "-0.0004465594",
+        "time": 1796616000022
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003884017",
+        "time": 1796619600059
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003087479",
+        "time": 1796623200077
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000043566",
+        "premium": "-0.0004651469",
+        "time": 1796626800030
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000100133",
+        "premium": "-0.0004198936",
+        "time": 1796630400042
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000058218",
+        "premium": "-0.0004534257",
+        "time": 1796634000042
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000074341",
+        "premium": "-0.0004405271",
+        "time": 1796637600023
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000000734",
+        "premium": "-0.0004941276",
+        "time": 1796641200000
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000036372",
+        "premium": "-0.0004709027",
+        "time": 1796644800023
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000204913",
+        "premium": "-0.0006639305",
+        "time": 1796648400063
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000114908",
+        "premium": "-0.0005919263",
+        "time": 1796652000055
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000068846",
+        "premium": "-0.0005550767",
+        "time": 1796655600050
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000387679",
+        "time": 1796659200003
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000089407",
+        "premium": "-0.0005715254",
+        "time": 1796662800042
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000074129",
+        "premium": "-0.0004406967",
+        "time": 1796666400010
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003587595",
+        "time": 1796670000060
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000002813",
+        "premium": "-0.0005022503",
+        "time": 1796673600046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000066221",
+        "premium": "-0.0004470236",
+        "time": 1796677200010
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000376154",
+        "time": 1796680800082
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003274008",
+        "time": 1796684400041
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003503552",
+        "time": 1796688000014
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000083061",
+        "premium": "-0.000433551",
+        "time": 1796691600058
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003705259",
+        "time": 1796695200063
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003279492",
+        "time": 1796698800044
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000053232",
+        "premium": "-0.0004574147",
+        "time": 1796702400046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003894176",
+        "time": 1796706000047
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003112961",
+        "time": 1796709600043
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000322515",
+        "time": 1796713200011
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003534588",
+        "time": 1796716800049
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000108613",
+        "premium": "-0.0004131098",
+        "time": 1796720400001
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003380429",
+        "time": 1796724000028
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003087338",
+        "time": 1796727600029
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000311698",
+        "time": 1796731200015
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003925567",
+        "time": 1796734800001
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000043913",
+        "premium": "-0.0004648698",
+        "time": 1796738400046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000008423",
+        "premium": "-0.0004326163",
+        "time": 1796742000026
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003014816",
+        "time": 1796745600011
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003690727",
+        "time": 1796749200030
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003330613",
+        "time": 1796752800037
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000238632",
+        "time": 1796756400006
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002722833",
+        "time": 1796760000010
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000344277",
+        "time": 1796763600069
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000043262",
+        "premium": "-0.0004653903",
+        "time": 1796767200047
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003803737",
+        "time": 1796770800081
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003731204",
+        "time": 1796774400060
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000017353",
+        "premium": "-0.0005138822",
+        "time": 1796778000056
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000003259",
+        "premium": "-0.0005026074",
+        "time": 1796781600056
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000045088",
+        "premium": "-0.0004639298",
+        "time": 1796785200033
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000088031",
+        "premium": "-0.0005704251",
+        "time": 1796788800007
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000141251",
+        "premium": "-0.0006130008",
+        "time": 1796792400049
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000192645",
+        "premium": "-0.0006541158",
+        "time": 1796796000127
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000205244",
+        "premium": "-0.0006641955",
+        "time": 1796799600023
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003511714",
+        "time": 1796803200007
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000360931",
+        "time": 1796806800014
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000031256",
+        "premium": "-0.000525005",
+        "time": 1796810400034
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000022443",
+        "premium": "-0.0005179545",
+        "time": 1796814000040
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000113808",
+        "premium": "-0.0004089534",
+        "time": 1796817600045
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003511158",
+        "time": 1796821200045
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000110474",
+        "premium": "-0.0004116209",
+        "time": 1796824800013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000050026",
+        "premium": "-0.0004599788",
+        "time": 1796828400009
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000092772",
+        "premium": "-0.0005742173",
+        "time": 1796832000009
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000119338",
+        "premium": "-0.0005954705",
+        "time": 1796835600041
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000032381",
+        "premium": "-0.0005259047",
+        "time": 1796839200013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000020792",
+        "premium": "-0.0004833666",
+        "time": 1796842800000
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000036386",
+        "premium": "-0.0004708911",
+        "time": 1796846400045
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000039547",
+        "premium": "-0.0004683624",
+        "time": 1796850000125
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000121124",
+        "premium": "-0.0005968995",
+        "time": 1796853600060
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000111535",
+        "premium": "-0.0005892279",
+        "time": 1796857200030
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000101322",
+        "premium": "-0.0005810574",
+        "time": 1796860800012
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000099626",
+        "premium": "-0.000579701",
+        "time": 1796864400021
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000079778",
+        "premium": "-0.0005638227",
+        "time": 1796868000040
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000025667",
+        "premium": "-0.0005205336",
+        "time": 1796871600041
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000007374",
+        "premium": "-0.0004941008",
+        "time": 1796875200069
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000030479",
+        "premium": "-0.0005243833",
+        "time": 1796878800070
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000073368",
+        "premium": "-0.0005586945",
+        "time": 1796882400031
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000002466",
+        "premium": "-0.0004980276",
+        "time": 1796886000023
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000011166",
+        "premium": "-0.0004106718",
+        "time": 1796889600038
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000007791",
+        "premium": "-0.0004376722",
+        "time": 1796893200030
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000117601",
+        "premium": "-0.0004059192",
+        "time": 1796896800000
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003967733",
+        "time": 1796900400056
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000047124",
+        "premium": "-0.0004623012",
+        "time": 1796904000009
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000030951",
+        "premium": "-0.0004752394",
+        "time": 1796907600070
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000022837",
+        "premium": "-0.0005182696",
+        "time": 1796911200048
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000091225",
+        "premium": "-0.0004270201",
+        "time": 1796914800029
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000010042",
+        "premium": "-0.0005080334",
+        "time": 1796918400052
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003761588",
+        "time": 1796922000057
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000024995",
+        "premium": "-0.0004800043",
+        "time": 1796925600025
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000074232",
+        "premium": "-0.0005593856",
+        "time": 1796929200024
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000041117",
+        "premium": "-0.0004671061",
+        "time": 1796932800017
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000019196",
+        "premium": "-0.0004846435",
+        "time": 1796936400064
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000029247",
+        "premium": "-0.0004766023",
+        "time": 1796940000066
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000085614",
+        "premium": "-0.0004315089",
+        "time": 1796943600040
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003761552",
+        "time": 1796947200021
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003623076",
+        "time": 1796950800059
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003620935",
+        "time": 1796954400019
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003728932",
+        "time": 1796958000028
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000072078",
+        "premium": "-0.0004423372",
+        "time": 1796961600002
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000094723",
+        "premium": "-0.0004242214",
+        "time": 1796965200016
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000096171",
+        "premium": "-0.0004230634",
+        "time": 1796968800000
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000085243",
+        "premium": "-0.0004318059",
+        "time": 1796972400032
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000079629",
+        "premium": "-0.0004362968",
+        "time": 1796976000037
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000013174",
+        "premium": "-0.000510539",
+        "time": 1796979600011
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003951842",
+        "time": 1796983200004
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003505527",
+        "time": 1796986800044
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003615354",
+        "time": 1796990400021
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000011598",
+        "premium": "-0.0004907214",
+        "time": 1796994000002
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000117062",
+        "premium": "-0.0004063505",
+        "time": 1796997600038
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000061661",
+        "premium": "-0.0004506713",
+        "time": 1797001200112
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000067217",
+        "premium": "-0.0004462263",
+        "time": 1797004800013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000007488",
+        "premium": "-0.0004940093",
+        "time": 1797008400015
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000093907",
+        "premium": "-0.0004248742",
+        "time": 1797012000034
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000082833",
+        "premium": "-0.0004337333",
+        "time": 1797015600044
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000009355",
+        "premium": "-0.0004925163",
+        "time": 1797019200055
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000009303",
+        "premium": "-0.0004925573",
+        "time": 1797022800007
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000013784",
+        "premium": "-0.0004889727",
+        "time": 1797026400073
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000106521",
+        "premium": "-0.0004147833",
+        "time": 1797030000044
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003408266",
+        "time": 1797033600013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003622839",
+        "time": 1797037200051
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000116109",
+        "premium": "-0.0004071131",
+        "time": 1797040800009
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000015081",
+        "premium": "-0.0004879351",
+        "time": 1797044400003
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000043804",
+        "premium": "-0.0004649569",
+        "time": 1797048000013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000097384",
+        "premium": "-0.0004220928",
+        "time": 1797051600030
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000088982",
+        "premium": "-0.0004288142",
+        "time": 1797055200009
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000081634",
+        "premium": "-0.0004346932",
+        "time": 1797058800039
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003973701",
+        "time": 1797062400018
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000005615",
+        "premium": "-0.0004550803",
+        "time": 1797066000017
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003955301",
+        "time": 1797069600014
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000006678",
+        "premium": "-0.0004946572",
+        "time": 1797073200031
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003833869",
+        "time": 1797076800025
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003509627",
+        "time": 1797080400082
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003737287",
+        "time": 1797084000027
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000004755",
+        "premium": "-0.0004619603",
+        "time": 1797087600028
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000049522",
+        "premium": "-0.0005396173",
+        "time": 1797091200056
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000026858",
+        "premium": "-0.0005214865",
+        "time": 1797094800056
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000062306",
+        "premium": "-0.0005498449",
+        "time": 1797098400019
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.000004788",
+        "premium": "-0.0005383037",
+        "time": 1797102000019
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000056812",
+        "premium": "-0.0004545507",
+        "time": 1797105600024
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000107965",
+        "premium": "-0.0004136276",
+        "time": 1797109200017
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000009665",
+        "premium": "-0.0004226801",
+        "time": 1797112800003
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003840514",
+        "time": 1797116400047
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.000011487",
+        "premium": "-0.0005918957",
+        "time": 1797120000078
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000046224",
+        "premium": "-0.0005369796",
+        "time": 1797123600004
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000049714",
+        "premium": "-0.0005397714",
+        "time": 1797127200014
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000018931",
+        "premium": "-0.0004848554",
+        "time": 1797130800062
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000063468",
+        "premium": "-0.0004492257",
+        "time": 1797134400059
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000034974",
+        "premium": "-0.0004720211",
+        "time": 1797138000010
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000028773",
+        "premium": "-0.0004769818",
+        "time": 1797141600039
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000095586",
+        "premium": "-0.0004235315",
+        "time": 1797145200017
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003755751",
+        "time": 1797148800019
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003686998",
+        "time": 1797152400093
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000327957",
+        "time": 1797156000084
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003972778",
+        "time": 1797159600052
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003892749",
+        "time": 1797163200050
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003770349",
+        "time": 1797166800014
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003083439",
+        "time": 1797170400021
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002725105",
+        "time": 1797174000049
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002958376",
+        "time": 1797177600012
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000115608",
+        "premium": "-0.000407514",
+        "time": 1797181200055
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000062641",
+        "premium": "-0.0005501125",
+        "time": 1797184800002
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000034675",
+        "premium": "-0.0004722603",
+        "time": 1797188400034
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000081622",
+        "premium": "-0.0004347021",
+        "time": 1797192000056
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000100818",
+        "premium": "-0.0004193457",
+        "time": 1797195600083
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000089902",
+        "premium": "-0.0004280784",
+        "time": 1797199200031
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000012009",
+        "premium": "-0.0005096075",
+        "time": 1797202800029
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000002258",
+        "premium": "-0.0004981933",
+        "time": 1797206400021
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000071524",
+        "premium": "-0.000442781",
+        "time": 1797210000061
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000001335",
+        "premium": "-0.0005010682",
+        "time": 1797213600075
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000000169",
+        "premium": "-0.0004986483",
+        "time": 1797217200053
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000384541",
+        "time": 1797220800022
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000074694",
+        "premium": "-0.0004402451",
+        "time": 1797224400009
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000018923",
+        "premium": "-0.0004848615",
+        "time": 1797228000053
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000023819",
+        "premium": "-0.0004809449",
+        "time": 1797231600047
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000103367",
+        "premium": "-0.0004173061",
+        "time": 1797235200026
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003332557",
+        "time": 1797238800016
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000002401",
+        "premium": "-0.0004980791",
+        "time": 1797242400013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000066624",
+        "premium": "-0.0004467005",
+        "time": 1797246000045
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000103783",
+        "premium": "-0.0004169737",
+        "time": 1797249600017
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000018161",
+        "premium": "-0.0005145287",
+        "time": 1797253200073
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000068912",
+        "premium": "-0.0004448706",
+        "time": 1797256800018
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003653809",
+        "time": 1797260400019
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003914183",
+        "time": 1797264000029
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000101",
+        "premium": "-0.0004192003",
+        "time": 1797267600049
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000004898",
+        "premium": "-0.0004608162",
+        "time": 1797271200035
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000020039",
+        "premium": "-0.0004839691",
+        "time": 1797274800026
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000013106",
+        "premium": "-0.0004895153",
+        "time": 1797278400045
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000369519",
+        "time": 1797282000011
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000120865",
+        "premium": "-0.0004033078",
+        "time": 1797285600030
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000021846",
+        "premium": "-0.0004825231",
+        "time": 1797289200046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000000752",
+        "premium": "-0.0004939842",
+        "time": 1797292800053
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000102792",
+        "premium": "-0.0005822337",
+        "time": 1797296400010
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000064004",
+        "premium": "-0.0005512029",
+        "time": 1797300000030
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000008793",
+        "premium": "-0.0005070345",
+        "time": 1797303600056
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000024606",
+        "premium": "-0.000480315",
+        "time": 1797307200031
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000117633",
+        "premium": "-0.0004058934",
+        "time": 1797310800061
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000096017",
+        "premium": "-0.000423186",
+        "time": 1797314400040
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003626852",
+        "time": 1797318000038
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000006493",
+        "premium": "-0.0004480562",
+        "time": 1797321600035
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000107701",
+        "premium": "-0.0004138393",
+        "time": 1797325200074
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000085961",
+        "premium": "-0.0004312311",
+        "time": 1797328800036
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000006109",
+        "premium": "-0.0004511281",
+        "time": 1797332400054
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000044588",
+        "premium": "-0.0004643294",
+        "time": 1797336000026
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000032495",
+        "premium": "-0.0004740041",
+        "time": 1797339600042
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.000002791",
+        "premium": "-0.000522328",
+        "time": 1797343200031
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000062282",
+        "premium": "-0.0004501741",
+        "time": 1797346800045
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003892467",
+        "time": 1797350400065
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003525474",
+        "time": 1797354000032
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000001583",
+        "premium": "-0.0005012664",
+        "time": 1797357600003
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003836579",
+        "time": 1797361200046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003937311",
+        "time": 1797364800007
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003686386",
+        "time": 1797368400049
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003303409",
+        "time": 1797372000030
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003353841",
+        "time": 1797375600009
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003539351",
+        "time": 1797379200067
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003928668",
+        "time": 1797382800009
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003837503",
+        "time": 1797386400065
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003435913",
+        "time": 1797390000032
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002312494",
+        "time": 1797393600026
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002817284",
+        "time": 1797397200041
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000272938",
+        "time": 1797400800033
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002869998",
+        "time": 1797404400037
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002710523",
+        "time": 1797408000027
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003589625",
+        "time": 1797411600004
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003873807",
+        "time": 1797415200065
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003259081",
+        "time": 1797418800020
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003204677",
+        "time": 1797422400050
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003014957",
+        "time": 1797426000059
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002933276",
+        "time": 1797429600002
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003396199",
+        "time": 1797433200021
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000046374",
+        "premium": "-0.0004629011",
+        "time": 1797436800001
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003602481",
+        "time": 1797440400005
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002919676",
+        "time": 1797444000013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002336729",
+        "time": 1797447600021
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003446548",
+        "time": 1797451200048
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003450387",
+        "time": 1797454800019
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003942821",
+        "time": 1797458400019
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003188829",
+        "time": 1797462000016
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003317745",
+        "time": 1797465600052
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003521723",
+        "time": 1797469200001
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000277793",
+        "time": 1797472800047
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003755802",
+        "time": 1797476400001
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002613246",
+        "time": 1797480000057
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002433103",
+        "time": 1797483600064
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002198009",
+        "time": 1797487200043
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000277439",
+        "time": 1797490800035
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003727495",
+        "time": 1797494400006
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003954384",
+        "time": 1797498000034
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000197935",
+        "time": 1797501600031
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000600451",
+        "time": 1797505200054
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001188534",
+        "time": 1797508800029
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001988249",
+        "time": 1797512400071
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001824808",
+        "time": 1797516000047
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003721955",
+        "time": 1797519600032
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002959879",
+        "time": 1797523200010
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000294992",
+        "time": 1797526800001
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002863266",
+        "time": 1797530400042
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003800142",
+        "time": 1797534000014
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000028265",
+        "premium": "-0.0004773883",
+        "time": 1797537600045
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000101421",
+        "premium": "-0.0004188634",
+        "time": 1797541200024
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003754673",
+        "time": 1797544800005
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000006084",
+        "premium": "-0.000451328",
+        "time": 1797548400065
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000039361",
+        "premium": "-0.000468511",
+        "time": 1797552000018
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000024921",
+        "premium": "-0.0004800633",
+        "time": 1797555600052
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.000001115",
+        "premium": "-0.0005089196",
+        "time": 1797559200079
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000039866",
+        "premium": "-0.0004681069",
+        "time": 1797562800042
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000008834",
+        "premium": "-0.0004929328",
+        "time": 1797566400063
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000036566",
+        "premium": "-0.0004707473",
+        "time": 1797570000057
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000023306",
+        "premium": "-0.0004813555",
+        "time": 1797573600047
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000073998",
+        "premium": "-0.0004408016",
+        "time": 1797577200062
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003957885",
+        "time": 1797580800038
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000080939",
+        "premium": "-0.000435249",
+        "time": 1797584400020
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000084598",
+        "premium": "-0.0004323219",
+        "time": 1797588000051
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000057537",
+        "premium": "-0.00054603",
+        "time": 1797591600064
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000080638",
+        "premium": "-0.0004354894",
+        "time": 1797595200004
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003965534",
+        "time": 1797598800063
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000001407",
+        "premium": "-0.0005011256",
+        "time": 1797602400081
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003952119",
+        "time": 1797606000040
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003225962",
+        "time": 1797609600000
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000282167",
+        "time": 1797613200060
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002939159",
+        "time": 1797616800037
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002606242",
+        "time": 1797620400043
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002733181",
+        "time": 1797624000011
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003917578",
+        "time": 1797627600041
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003247731",
+        "time": 1797631200066
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001640159",
+        "time": 1797634800008
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002015402",
+        "time": 1797638400062
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001835763",
+        "time": 1797642000010
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001662104",
+        "time": 1797645600025
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001781126",
+        "time": 1797649200065
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003523062",
+        "time": 1797652800051
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002543881",
+        "time": 1797656400060
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000163387",
+        "time": 1797660000048
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000981013",
+        "time": 1797663600031
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.00011999",
+        "time": 1797667200007
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000117037",
+        "time": 1797670800029
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0000311427",
+        "time": 1797674400010
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002054339",
+        "time": 1797678000005
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000130028",
+        "time": 1797681600051
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002029115",
+        "time": 1797685200059
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001531589",
+        "time": 1797688800000
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0001655028",
+        "time": 1797692400097
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000238702",
+        "time": 1797696000026
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003153257",
+        "time": 1797699600019
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002398805",
+        "time": 1797703200066
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000072157",
+        "premium": "-0.0004422746",
+        "time": 1797706800021
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.00035154",
+        "time": 1797710400035
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003168584",
+        "time": 1797714000055
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000261156",
+        "time": 1797717600043
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002783533",
+        "time": 1797721200015
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002857344",
+        "time": 1797724800043
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002761878",
+        "time": 1797728400023
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002628717",
+        "time": 1797732000047
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000094813",
+        "premium": "-0.0004241494",
+        "time": 1797735600051
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000383187",
+        "time": 1797739200048
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000122192",
+        "premium": "-0.0004022461",
+        "time": 1797742800003
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000101491",
+        "premium": "-0.0004188074",
+        "time": 1797746400058
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003381602",
+        "time": 1797750000049
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000102719",
+        "premium": "-0.0004178248",
+        "time": 1797753600054
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003946356",
+        "time": 1797757200051
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000111071",
+        "premium": "-0.000411143",
+        "time": 1797760800058
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000089692",
+        "premium": "-0.000428246",
+        "time": 1797764400025
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003956843",
+        "time": 1797768000028
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000121844",
+        "premium": "-0.0004025247",
+        "time": 1797771600050
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003675906",
+        "time": 1797775200051
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000037224",
+        "premium": "-0.0004702204",
+        "time": 1797778800040
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000122632",
+        "premium": "-0.0004018945",
+        "time": 1797782400063
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002977202",
+        "time": 1797786000042
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003391549",
+        "time": 1797789600001
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000091596",
+        "premium": "-0.0004267233",
+        "time": 1797793200046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003825631",
+        "time": 1797796800000
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000067657",
+        "premium": "-0.0004458743",
+        "time": 1797800400059
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000075605",
+        "premium": "-0.0004395156",
+        "time": 1797804000081
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000061019",
+        "premium": "-0.0004511851",
+        "time": 1797807600069
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000071168",
+        "premium": "-0.0004430653",
+        "time": 1797811200018
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000004856",
+        "premium": "-0.000503885",
+        "time": 1797814800020
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000103932",
+        "premium": "-0.0004168543",
+        "time": 1797818400038
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000092281",
+        "premium": "-0.0004261749",
+        "time": 1797822000020
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000111094",
+        "premium": "-0.0004111251",
+        "time": 1797825600013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003469998",
+        "time": 1797829200047
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003284823",
+        "time": 1797832800044
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003487629",
+        "time": 1797836400022
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000122035",
+        "premium": "-0.0004023717",
+        "time": 1797840000082
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000014064",
+        "premium": "-0.0004887486",
+        "time": 1797843600041
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003944089",
+        "time": 1797847200067
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000096744",
+        "premium": "-0.0004226048",
+        "time": 1797850800058
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000121091",
+        "premium": "-0.0004031273",
+        "time": 1797854400023
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000077734",
+        "premium": "-0.0004378127",
+        "time": 1797858000017
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000068567",
+        "premium": "-0.000445146",
+        "time": 1797861600053
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000042825",
+        "premium": "-0.0004657399",
+        "time": 1797865200052
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000123769",
+        "premium": "-0.0004009849",
+        "time": 1797868800005
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003999056",
+        "time": 1797872400048
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003795576",
+        "time": 1797876000011
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000076512",
+        "premium": "-0.0004387905",
+        "time": 1797879600035
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000048935",
+        "premium": "-0.0004608522",
+        "time": 1797883200092
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000043356",
+        "premium": "-0.0004653154",
+        "time": 1797886800067
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000055348",
+        "premium": "-0.000455722",
+        "time": 1797890400043
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000371642",
+        "time": 1797894000044
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003323884",
+        "time": 1797897600044
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003863302",
+        "time": 1797901200033
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000066527",
+        "premium": "-0.0004467787",
+        "time": 1797904800027
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003581007",
+        "time": 1797908400018
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003424819",
+        "time": 1797912000016
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000105027",
+        "premium": "-0.0004159785",
+        "time": 1797915600006
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000016233",
+        "premium": "-0.0004870136",
+        "time": 1797919200001
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000001216",
+        "premium": "-0.0004902717",
+        "time": 1797922800028
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000101972",
+        "premium": "-0.0004184227",
+        "time": 1797926400018
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000074178",
+        "premium": "-0.0004406579",
+        "time": 1797930000016
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000063189",
+        "premium": "-0.0004494491",
+        "time": 1797933600027
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000099774",
+        "premium": "-0.0004201806",
+        "time": 1797937200006
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000027621",
+        "premium": "-0.0004779034",
+        "time": 1797940800065
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000003109",
+        "premium": "-0.0004751279",
+        "time": 1797944400005
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000003048",
+        "premium": "-0.0004975612",
+        "time": 1797948000052
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000033429",
+        "premium": "-0.0004732571",
+        "time": 1797951600007
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000093743",
+        "premium": "-0.0004250056",
+        "time": 1797955200005
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000061226",
+        "premium": "-0.0004510189",
+        "time": 1797958800023
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000029987",
+        "premium": "-0.0005239895",
+        "time": 1797962400062
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000059148",
+        "premium": "-0.0004526813",
+        "time": 1797966000018
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000103819",
+        "premium": "-0.000416945",
+        "time": 1797969600029
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003576277",
+        "time": 1797973200053
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002938952",
+        "time": 1797976800040
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002683428",
+        "time": 1797980400003
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003752227",
+        "time": 1797984000038
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000049174",
+        "premium": "-0.0004606611",
+        "time": 1797987600043
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000036852",
+        "premium": "-0.0004705181",
+        "time": 1797991200042
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000073504",
+        "premium": "-0.0004411965",
+        "time": 1797994800023
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000013609",
+        "premium": "-0.0004891126",
+        "time": 1797998400022
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000000355",
+        "premium": "-0.0004971603",
+        "time": 1798002000001
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000022866",
+        "premium": "-0.0005182926",
+        "time": 1798005600012
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000044469",
+        "premium": "-0.0005355755",
+        "time": 1798009200029
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000014154",
+        "premium": "-0.0005113234",
+        "time": 1798012800009
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000095364",
+        "premium": "-0.0004237086",
+        "time": 1798016400043
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000084163",
+        "premium": "-0.0004326692",
+        "time": 1798020000004
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000076522",
+        "premium": "-0.0004387826",
+        "time": 1798023600011
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000111266",
+        "premium": "-0.0004109875",
+        "time": 1798027200112
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000123067",
+        "premium": "-0.0004015463",
+        "time": 1798030800043
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000071279",
+        "premium": "-0.0004429768",
+        "time": 1798034400062
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000054437",
+        "premium": "-0.0005435499",
+        "time": 1798038000052
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000006671",
+        "premium": "-0.0004466322",
+        "time": 1798041600006
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000098585",
+        "premium": "-0.0004211324",
+        "time": 1798045200008
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000121781",
+        "premium": "-0.0004025751",
+        "time": 1798048800062
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003375135",
+        "time": 1798052400059
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000319553",
+        "time": 1798056000055
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003185983",
+        "time": 1798059600063
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003587769",
+        "time": 1798063200039
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002720978",
+        "time": 1798066800032
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002697999",
+        "time": 1798070400073
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003278953",
+        "time": 1798074000042
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000304837",
+        "time": 1798077600023
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002202278",
+        "time": 1798081200053
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000198357",
+        "time": 1798084800063
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000212901",
+        "time": 1798088400026
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002109609",
+        "time": 1798092000104
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000259624",
+        "time": 1798095600067
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003228515",
+        "time": 1798099200006
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002728386",
+        "time": 1798102800051
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002528997",
+        "time": 1798106400010
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002411649",
+        "time": 1798110000048
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002500415",
+        "time": 1798113600031
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002111544",
+        "time": 1798117200003
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.000266437",
+        "time": 1798120800042
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002842268",
+        "time": 1798124400016
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002608581",
+        "time": 1798128000058
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003754093",
+        "time": 1798131600007
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000114254",
+        "premium": "-0.000408597",
+        "time": 1798135200025
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000117948",
+        "premium": "-0.0004056418",
+        "time": 1798138800003
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000074272",
+        "premium": "-0.0004405821",
+        "time": 1798142400029
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000123368",
+        "premium": "-0.0004013055",
+        "time": 1798146000046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000082639",
+        "premium": "-0.0004338886",
+        "time": 1798149600024
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000009646",
+        "premium": "-0.0004228324",
+        "time": 1798153200014
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000103561",
+        "premium": "-0.0004171513",
+        "time": 1798156800060
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000091917",
+        "premium": "-0.0004264665",
+        "time": 1798160400057
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000074648",
+        "premium": "-0.0004402814",
+        "time": 1798164000018
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000004888",
+        "premium": "-0.0005039106",
+        "time": 1798167600021
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000010752",
+        "premium": "-0.0004913985",
+        "time": 1798171200002
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000024012",
+        "premium": "-0.0005192092",
+        "time": 1798174800069
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000051407",
+        "premium": "-0.0004588744",
+        "time": 1798178400036
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000048907",
+        "premium": "-0.0004608748",
+        "time": 1798182000056
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000024111",
+        "premium": "-0.0004807114",
+        "time": 1798185600054
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000014736",
+        "premium": "-0.0005117889",
+        "time": 1798189200083
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000040479",
+        "premium": "-0.0004676168",
+        "time": 1798192800007
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000036584",
+        "premium": "-0.0004707329",
+        "time": 1798196400044
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000065369",
+        "premium": "-0.0004477051",
+        "time": 1798200000023
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000037339",
+        "premium": "-0.0004701285",
+        "time": 1798203600019
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000000332",
+        "premium": "-0.0004973437",
+        "time": 1798207200024
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000007569",
+        "premium": "-0.0004394482",
+        "time": 1798210800035
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000002273",
+        "premium": "-0.0004981814",
+        "time": 1798214400011
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000038626",
+        "premium": "-0.0004690994",
+        "time": 1798218000020
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000004984",
+        "premium": "-0.0005039876",
+        "time": 1798221600055
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000054296",
+        "premium": "-0.0004565631",
+        "time": 1798225200011
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000068124",
+        "premium": "-0.000445501",
+        "time": 1798228800040
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000095196",
+        "premium": "-0.0004238433",
+        "time": 1798232400007
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003879105",
+        "time": 1798236000026
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000060747",
+        "premium": "-0.0004514023",
+        "time": 1798239600037
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000030973",
+        "premium": "-0.0004752218",
+        "time": 1798243200002
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003900259",
+        "time": 1798246800089
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000121328",
+        "premium": "-0.0004029374",
+        "time": 1798250400063
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000100525",
+        "premium": "-0.0004195803",
+        "time": 1798254000028
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000009272",
+        "premium": "-0.0004925825",
+        "time": 1798257600003
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000025204",
+        "premium": "-0.0005201631",
+        "time": 1798261200109
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000004219",
+        "premium": "-0.0005033751",
+        "time": 1798264800029
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000030736",
+        "premium": "-0.0005245885",
+        "time": 1798268400036
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000047131",
+        "premium": "-0.0005377049",
+        "time": 1798272000058
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000004411",
+        "premium": "-0.0004964715",
+        "time": 1798275600082
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000056601",
+        "premium": "-0.0004547191",
+        "time": 1798279200066
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000000851",
+        "premium": "-0.0004993188",
+        "time": 1798282800053
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.000000477",
+        "premium": "-0.0005038157",
+        "time": 1798286400050
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000077247",
+        "premium": "-0.0004382026",
+        "time": 1798290000039
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000062034",
+        "premium": "-0.0004503729",
+        "time": 1798293600008
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000117687",
+        "premium": "-0.0004058504",
+        "time": 1798297200056
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000103973",
+        "premium": "-0.0004168219",
+        "time": 1798300800025
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000032989",
+        "premium": "-0.0004736089",
+        "time": 1798304400096
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000026223",
+        "premium": "-0.0004790217",
+        "time": 1798308000028
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000006821",
+        "premium": "-0.0004454318",
+        "time": 1798311600087
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000095697",
+        "premium": "-0.0004234426",
+        "time": 1798315200079
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000074172",
+        "premium": "-0.0004406623",
+        "time": 1798318800054
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000008443",
+        "premium": "-0.0005067545",
+        "time": 1798322400007
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000018575",
+        "premium": "-0.0005148603",
+        "time": 1798326000058
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000000333",
+        "premium": "-0.0004973359",
+        "time": 1798329600058
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000030374",
+        "premium": "-0.0005242994",
+        "time": 1798333200028
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000039721",
+        "premium": "-0.0005317771",
+        "time": 1798336800132
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000092017",
+        "premium": "-0.0005736134",
+        "time": 1798340400017
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000079638",
+        "premium": "-0.0005637102",
+        "time": 1798344000017
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000026935",
+        "premium": "-0.0005215484",
+        "time": 1798347600028
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000001781",
+        "premium": "-0.000498575",
+        "time": 1798351200055
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000023249",
+        "premium": "-0.000481401",
+        "time": 1798354800026
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000003453",
+        "premium": "-0.0005027622",
+        "time": 1798358400085
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000001011",
+        "premium": "-0.0004991912",
+        "time": 1798362000003
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000001135",
+        "premium": "-0.0004990916",
+        "time": 1798365600037
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000006203",
+        "premium": "-0.0004950375",
+        "time": 1798369200022
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000015032",
+        "premium": "-0.000512026",
+        "time": 1798372800082
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000001377",
+        "premium": "-0.0004889836",
+        "time": 1798376400118
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000039814",
+        "premium": "-0.0004681489",
+        "time": 1798380000062
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000023918",
+        "premium": "-0.0004808655",
+        "time": 1798383600013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000051903",
+        "premium": "-0.0004584773",
+        "time": 1798387200004
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000062675",
+        "premium": "-0.0004498601",
+        "time": 1798390800041
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000070897",
+        "premium": "-0.0004432822",
+        "time": 1798394400016
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003744798",
+        "time": 1798398000017
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003759383",
+        "time": 1798401600089
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003790722",
+        "time": 1798405200113
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.000005528",
+        "premium": "-0.0004557763",
+        "time": 1798408800046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000042872",
+        "premium": "-0.0004657027",
+        "time": 1798412400050
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000071304",
+        "premium": "-0.0005570433",
+        "time": 1798416000040
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000097213",
+        "premium": "-0.00057777",
+        "time": 1798419600002
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000060399",
+        "premium": "-0.0005483189",
+        "time": 1798423200064
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000020596",
+        "premium": "-0.0004835235",
+        "time": 1798426800043
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003809087",
+        "time": 1798430400035
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000058725",
+        "premium": "-0.0004530202",
+        "time": 1798434000030
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000095711",
+        "premium": "-0.0004234314",
+        "time": 1798437600027
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003915461",
+        "time": 1798441200047
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000005595",
+        "premium": "-0.0005044761",
+        "time": 1798444800106
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000034393",
+        "premium": "-0.0005275147",
+        "time": 1798448400037
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000043623",
+        "premium": "-0.0005348984",
+        "time": 1798452000046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "-0.0000051352",
+        "premium": "-0.0005410818",
+        "time": 1798455600053
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000003892",
+        "premium": "-0.0004968862",
+        "time": 1798459200005
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000034094",
+        "premium": "-0.0004727248",
+        "time": 1798462800063
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003963082",
+        "time": 1798466400040
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000095708",
+        "premium": "-0.0004234334",
+        "time": 1798470000006
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000110688",
+        "premium": "-0.0004114494",
+        "time": 1798473600081
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000066138",
+        "premium": "-0.0004470894",
+        "time": 1798477200002
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000067292",
+        "premium": "-0.0004461661",
+        "time": 1798480800013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000098699",
+        "premium": "-0.0004210407",
+        "time": 1798484400031
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000078654",
+        "premium": "-0.0004370768",
+        "time": 1798488000046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003742632",
+        "time": 1798491600046
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003438057",
+        "time": 1798495200013
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003828438",
+        "time": 1798498800042
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003825433",
+        "time": 1798502400051
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0002964288",
+        "time": 1798506000081
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003218945",
+        "time": 1798509600035
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003240121",
+        "time": 1798513200019
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003180296",
+        "time": 1798516800012
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003272476",
+        "time": 1798520400094
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003470005",
+        "time": 1798524000014
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003707303",
+        "time": 1798527600018
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000125",
+        "premium": "-0.0003643288",
+        "time": 1798531200032
+      },
+      {
+        "coin": "ETH",
+        "fundingRate": "0.0000112707",
+        "premium": "-0.0004098343",
+        "time": 1798534800002
+      }
+    ],
+    "meta": {
+      "pages": 2,
+      "n_rows": 720,
+      "start_ms": 1795943714553,
+      "end_ms": 1798535714553,
+      "first_time": 1795946400032,
+      "last_time": 1798534800002,
+      "hit_hard_cap": false,
+      "stalled": false,
+      "page_size": 500
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "pulled_at_utc": "2026-12-30T08:52:37Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "userNonFundingLedgerUpdates",
+    "user": "0x6e69172b8f91bdca164376d71134dd0b2f2798a0",
+    "startTime": 0,
+    "endTime": 1798620450106
+  },
+  "response": {
+    "rows": [
+      {
+        "time": 1753513040897,
+        "hash": "0x6bd1cf234000f1a8e822c5dd05098db6f7117939fafa6735e5c5b823183e8620",
+        "delta": {
+          "type": "deposit",
+          "usdc": "193091.93"
+        }
+      },
+      {
+        "time": 1753513054244,
+        "hash": "0x6c3884da2a720e4a7e98042841a9a902010d006ab6c9b0cb8a93f265332dc0fc",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "193091.93"
+        }
+      },
+      {
+        "time": 1753524415997,
+        "hash": "0x0ebfc13a674e9c64745a190e45b5a95e29972a1a7636ffb27b522d05dad28447",
+        "delta": {
+          "type": "deposit",
+          "usdc": "329839.38"
+        }
+      },
+      {
+        "time": 1753524426435,
+        "hash": "0xb06af3e7a1a8851df292042843efe301ee00f9ab89680e0f55065f2f0a141ebc",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "329839.38"
+        }
+      },
+      {
+        "time": 1753752448147,
+        "hash": "0xcd74bdb81223c686a09d455bcca40e99990a0ac7bed5929bcc6e49c296a0c9fc",
+        "delta": {
+          "type": "deposit",
+          "usdc": "196669.26"
+        }
+      },
+      {
+        "time": 1753752460567,
+        "hash": "0xc7389ee3825b8967babf042870359e02028600ffe5a4b71fd7216c65757cf0e2",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "196669.26"
+        }
+      }
+    ],
+    "meta": {
+      "pages": 1,
+      "n_rows": 6,
+      "start_ms": 0,
+      "end_ms": 1798620450106,
+      "first_time": 1753513040897,
+      "last_time": 1753752460567,
+      "hit_hard_cap": false,
+      "stalled": false,
+      "page_size": 500
+    }
+  }
+}

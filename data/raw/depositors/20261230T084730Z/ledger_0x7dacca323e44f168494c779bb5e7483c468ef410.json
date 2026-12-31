@@ -1,0 +1,1323 @@
+{
+  "pulled_at_utc": "2026-12-30T08:56:35Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "userNonFundingLedgerUpdates",
+    "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+    "startTime": 0,
+    "endTime": 1798620450106
+  },
+  "response": {
+    "rows": [
+      {
+        "time": 1712407404416,
+        "hash": "0xa586138d22b23c3fc1a0d58c70a96a4cc4fead9eacd45b51775a2458eddba2d4",
+        "delta": {
+          "type": "deposit",
+          "usdc": "1000.0"
+        }
+      },
+      {
+        "time": 1712407499676,
+        "hash": "0xc9a96a16b7872b9ba4db04085c833b01150095b0bb692cfa95b5feee7a2a8401",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "1000.0"
+        }
+      },
+      {
+        "time": 1712407867031,
+        "hash": "0x1bf61989506cf18c5a91daeb7e79853fadd22f1fdd96962059ead28fe218126f",
+        "delta": {
+          "type": "deposit",
+          "usdc": "1200000.0"
+        }
+      },
+      {
+        "time": 1712407906603,
+        "hash": "0x6ad35a834d46938c51c604085c87ab014e006cf4b65cb3cc00e49ce39e429286",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "999000.0"
+        }
+      },
+      {
+        "time": 1712408079186,
+        "hash": "0xfa7d81f67ba2b593b0ac04085c8995020101009c4f32cb6d908fd0962890ec05",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0x1962905b0a2d0ce7907ae1a0d17f3e4a1f63dfb7",
+          "usdc": "50000.0"
+        }
+      },
+      {
+        "time": 1712408175089,
+        "hash": "0xc59de0815bd1883777a004085c8aab01ec003f262344530946130672bb3d98f4",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0x97a7da11f713627f5d2e6ea67f97cafd715e84df",
+          "usdc": "50000.0"
+        }
+      },
+      {
+        "time": 1712408246599,
+        "hash": "0x4effd9e2e1f5f9828b0c04085c8b7601e3006ca49d3d0cd1824609730e012d75",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0x4a0aee02132a411cfcf79a486f0e2d7c5152e94a",
+          "usdc": "20000.0"
+        }
+      },
+      {
+        "time": 1712408509367,
+        "hash": "0xf6d3ca01b1a5d55a242404085c8e4e020147004d1d18227449bdc31204ab0036",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xb44f54c16ef229a459c26e9dc2d00f80936f66c5",
+          "usdc": "10000.0"
+        }
+      },
+      {
+        "time": 1712408605761,
+        "hash": "0x9c4ce6e19a4a35f9213d04085c8f6201330003708e187577b9c0088ec321e1ee",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0x4188e635ec9e5ca46791bc1c425f0cd9c0a8188a",
+          "usdc": "10000.0"
+        }
+      },
+      {
+        "time": 1714591273480,
+        "hash": "0x0a33c3c72068b0ac9c880408b6cd4702018a000000adc66724955470bb1c8238",
+        "delta": {
+          "type": "vaultDistribution",
+          "vault": "0x4188e635ec9e5ca46791bc1c425f0cd9c0a8188a",
+          "usdc": "29008.951114"
+        }
+      },
+      {
+        "time": 1716892289602,
+        "hash": "0x8cf9491910af7489341d040a1c829d017a00951276db6f53383a456bc71e08d2",
+        "delta": {
+          "type": "vaultDistribution",
+          "vault": "0x4188e635ec9e5ca46791bc1c425f0cd9c0a8188a",
+          "usdc": "14.364457"
+        }
+      },
+      {
+        "time": 1717761831225,
+        "hash": "0xc99a6104637414111748040ae5431e0158007284728550a9589459d41a638c08",
+        "delta": {
+          "type": "subAccountTransfer",
+          "usdc": "20000.0",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0xc51344e3ba83be020391b7e39e24e1bff6b817c2"
+        }
+      },
+      {
+        "time": 1717795518521,
+        "hash": "0xd904ed55e5b8fd9fb85f040aed0a2a013100032f8b4dd0d85ce4fd51f41d68e1",
+        "delta": {
+          "type": "subAccountTransfer",
+          "usdc": "7667.42",
+          "user": "0xc51344e3ba83be020391b7e39e24e1bff6b817c2",
+          "destination": "0x7dacca323e44f168494c779bb5e7483c468ef410"
+        }
+      },
+      {
+        "time": 1719234964077,
+        "hash": "0x38fea8eae8a32b0a36f9040c38c8da013c00ad0a8f111bee9ead3c2db9d2c11a",
+        "delta": {
+          "type": "vaultDistribution",
+          "vault": "0xb44f54c16ef229a459c26e9dc2d00f80936f66c5",
+          "usdc": "808.579078"
+        }
+      },
+      {
+        "time": 1719443617161,
+        "hash": "0x0943b1625205e38b40bf040c63d722012f002435c20d9a30c1db48898864363c",
+        "delta": {
+          "type": "vaultWithdraw",
+          "vault": "0x97a7da11f713627f5d2e6ea67f97cafd715e84df",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "requestedUsd": "16858.651489",
+          "commission": "0.0",
+          "closingCost": "0.644152",
+          "basis": "49999.999997",
+          "netWithdrawnUsd": "16858.007337"
+        }
+      },
+      {
+        "time": 1719443719690,
+        "hash": "0x40a716fddcdb34f36387040c63db310115002b1781c8e525a64cf7c1baa2a0ef",
+        "delta": {
+          "type": "accountClassTransfer",
+          "usdc": "28991.59",
+          "toPerp": false
+        }
+      },
+      {
+        "time": 1719579605708,
+        "hash": "0x33e6529f4a92c4fbca53040c7904d7015400cb4169ef6f1367bd802abb0e8816",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "CATNIP",
+          "amount": "3347.06972331"
+        }
+      },
+      {
+        "time": 1719828058562,
+        "hash": "0x127f04ec7e3e6e69ee5e040c9fa2e40133003d7dfda8982d94748a617c4b87eb",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "GUP",
+          "amount": "266.95288532"
+        }
+      },
+      {
+        "time": 1719907717522,
+        "hash": "0x8f21361c99a10e834e56040cad07da0148008afd748ec21bf2037a8f5111ef4b",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "GPT",
+          "amount": "444619.0208961"
+        }
+      },
+      {
+        "time": 1719933380767,
+        "hash": "0x5de0304dab962aa2a9b5040cb167640185006343d5966cfe981c84e0fdad3636",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "PURRPS",
+          "amount": "133418.90005"
+        }
+      },
+      {
+        "time": 1720102279845,
+        "hash": "0xa34e62584a40aec49706040cce28f70177005859f75be105ca7c9e7f802cdb21",
+        "delta": {
+          "type": "vaultDistribution",
+          "vault": "0xb44f54c16ef229a459c26e9dc2d00f80936f66c5",
+          "usdc": "4.623576"
+        }
+      },
+      {
+        "time": 1720255023754,
+        "hash": "0x1df3365cd25abe832eaf040cee022d01510034f66206ddeb4a107e6ef2448bb8",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "BID",
+          "amount": "3748630.324"
+        }
+      },
+      {
+        "time": 1720281247474,
+        "hash": "0x386ce84709b8ec46b20b040cf450030163007c0feaac902f8f21679acaaf82ba",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "HODL",
+          "amount": "445.9826028"
+        }
+      },
+      {
+        "time": 1720386867388,
+        "hash": "0xf22eb8292df338a466bf040d0da3a5016c00004e6b905ce50e8c1ea5e66eb99f",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "VEGAS",
+          "amount": "1338.56281947"
+        }
+      },
+      {
+        "time": 1720508254355,
+        "hash": "0xe7630d40b53cf93f6b3e040d28d247013400a697c333b4aadd5898e26daa9bb3",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "ASI",
+          "amount": "4449.882267"
+        }
+      },
+      {
+        "time": 1720681168030,
+        "hash": "0xec54e733a44e2ae44b52040d45d901017b008f7394436d5ae906252a0576a804",
+        "delta": {
+          "type": "vaultWithdraw",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "requestedUsd": "9999.999999",
+          "commission": "0.0",
+          "closingCost": "0.0",
+          "basis": "9227.778057",
+          "netWithdrawnUsd": "9999.999999"
+        }
+      },
+      {
+        "time": 1720681249786,
+        "hash": "0xe0feb39e8b9dd2089983040d45dc870157000c32028902696174bcff0e1e7828",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0x8fc7c0442e582bca195978c5a4fdec2e7c5bb0f7",
+          "usdc": "5000.0"
+        }
+      },
+      {
+        "time": 1720681267987,
+        "hash": "0xcd1223d507226018d45f040d45dd500141006aefc838a93bb3b5c5d4e1c4e8e0",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0x8fc7c0442e582bca195978c5a4fdec2e7c5bb0f7",
+          "usdc": "1000.0"
+        }
+      },
+      {
+        "time": 1720681288058,
+        "hash": "0x0a703b6d9a27e3b46567040d45de3001d6007357f5742cc0d7ed88dbf8a110c1",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0x8fc7c0442e582bca195978c5a4fdec2e7c5bb0f7",
+          "usdc": "1000.0"
+        }
+      },
+      {
+        "time": 1720714778142,
+        "hash": "0x87aaa06b50cf72970e9e040d4b955f01930013b26f06839d33dfa7e8116e64db",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "3004.631189"
+        }
+      },
+      {
+        "time": 1720773628993,
+        "hash": "0x4328d23bc6ebc706467e040d5594050162000a727165cb063076506fd053583b",
+        "delta": {
+          "type": "vaultWithdraw",
+          "vault": "0x1962905b0a2d0ce7907ae1a0d17f3e4a1f63dfb7",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "requestedUsd": "15000.0",
+          "commission": "0.0",
+          "closingCost": "0.0",
+          "basis": "35957.202434",
+          "netWithdrawnUsd": "15000.0"
+        }
+      },
+      {
+        "time": 1720773646994,
+        "hash": "0x930ca406a86dec2f2887040d5594d001ce0080bd00762298daf4f43d8811b064",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0x8fc7c0442e582bca195978c5a4fdec2e7c5bb0f7",
+          "usdc": "15000.0"
+        }
+      },
+      {
+        "time": 1720798022563,
+        "hash": "0x49f4dd084c80244edb8a040d59bc4c012000fdbd59eff42b0e9688b99aef7909",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "VAPOR",
+          "amount": "266164.10502"
+        }
+      },
+      {
+        "time": 1721482345723,
+        "hash": "0x56e5c4a494c44a41069b8d7a1697613e261d059824b98124f975232356e0758e",
+        "delta": {
+          "type": "deposit",
+          "usdc": "108398.65"
+        }
+      },
+      {
+        "time": 1721483657097,
+        "hash": "0xc1135128b0facece8a92040dce546701620036ee2188a6ec5a7da2a11ceba64b",
+        "delta": {
+          "type": "subAccountTransfer",
+          "usdc": "108398.65",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0xb06aaa8d7cd00e5d57b9c28d78267a1211677018"
+        }
+      },
+      {
+        "time": 1721484079629,
+        "hash": "0x1c4219ee3f2929f06fee040dce66d70134008ab11d4eab87627d2af5b5de8146",
+        "delta": {
+          "type": "subAccountTransfer",
+          "usdc": "10.0",
+          "user": "0xb06aaa8d7cd00e5d57b9c28d78267a1211677018",
+          "destination": "0x7dacca323e44f168494c779bb5e7483c468ef410"
+        }
+      },
+      {
+        "time": 1721485642153,
+        "hash": "0x9a726fd08253a47a86f7040dceab10013f00c3c7b41eb2a6b877653b24c86e82",
+        "delta": {
+          "type": "subAccountTransfer",
+          "usdc": "108388.65",
+          "user": "0xb06aaa8d7cd00e5d57b9c28d78267a1211677018",
+          "destination": "0x7dacca323e44f168494c779bb5e7483c468ef410"
+        }
+      },
+      {
+        "time": 1721500619321,
+        "hash": "0xa627e97a7917f8adb498040dd13852013b0088508768eaefd20007d3011fe3c4",
+        "delta": {
+          "type": "subAccountTransfer",
+          "usdc": "10.0",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0xb06aaa8d7cd00e5d57b9c28d78267a1211677018"
+        }
+      },
+      {
+        "time": 1721595599342,
+        "hash": "0x5076e36ba803907cced8040de15fcc011d0042b374245f63b9386ef16c4d031a",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "FUN",
+          "amount": "475.700065"
+        }
+      },
+      {
+        "time": 1722009606126,
+        "hash": "0xa092ed95ba624478fecd040e281ec00165001c2db32567025770482e21521f32",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "HPEPE",
+          "amount": "2207.61213"
+        }
+      },
+      {
+        "time": 1722524399724,
+        "hash": "0xfc878c8a2c707dc634f0040e802d0f01850066b87d5b4037ea2c78c016a4731b",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "MBAPPE",
+          "amount": "885.1046396"
+        }
+      },
+      {
+        "time": 1722539568183,
+        "hash": "0x4fe1e4eb27e4ee895f608047ee13619a4480ed9be632791c6e4bd6f85b242d58",
+        "delta": {
+          "type": "deposit",
+          "usdc": "99857.5"
+        }
+      },
+      {
+        "time": 1722624819609,
+        "hash": "0xec7e77661d6c5d54533bab50ff9abb1ed829e273dc8c56b3261ed9b4184f60e2",
+        "delta": {
+          "type": "deposit",
+          "usdc": "199691.84"
+        }
+      },
+      {
+        "time": 1722716662797,
+        "hash": "0xda9d83f84351caf54ca890f7f3e02d77471111c834a890003ca03bcb5a3d0592",
+        "delta": {
+          "type": "deposit",
+          "usdc": "199688.94"
+        }
+      },
+      {
+        "time": 1722836065207,
+        "hash": "0x11be126ac36acede159b64776c319d366d02f8dda1457ccc6b377e1dd4628930",
+        "delta": {
+          "type": "deposit",
+          "usdc": "499619.99"
+        }
+      },
+      {
+        "time": 1723438866751,
+        "hash": "0x3841e56d706b568d7b3b040f2cd6da012f00cb6e16e595e591b0f52445e92fc2",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "ARI",
+          "amount": "13275.09770026"
+        }
+      },
+      {
+        "time": 1724080037375,
+        "hash": "0x80958282b9717b3dd1a5040fc5c24901de0006bff1a2e940e5104025bdd33269",
+        "delta": {
+          "type": "vaultDistribution",
+          "vault": "0x97a7da11f713627f5d2e6ea67f97cafd715e84df",
+          "usdc": "0.0"
+        }
+      },
+      {
+        "time": 1728308396095,
+        "hash": "0x6033890ec6393c0b6bbb0413ae94be013900305e45d46a5f711ce8966a37234a",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "OMNIX",
+          "amount": "31203.446461"
+        }
+      },
+      {
+        "time": 1732028390380,
+        "hash": "0xd446fa997605b1a49822041731d9120176003d2967355f1d74869ed3a253051f",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "UP",
+          "amount": "303.7038148"
+        }
+      },
+      {
+        "time": 1732492740473,
+        "hash": "0x9d6a55e2ef892787c1800417a1db0702011d00e9863fbd9c1c53820b0088c7a3",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "LUCKY",
+          "amount": "72460.79385"
+        }
+      },
+      {
+        "time": 1732864901512,
+        "hash": "0x6338f976b131bf1c81190417fb53ce017e009be69430364bdb18838e6ebef789",
+        "delta": {
+          "type": "accountClassTransfer",
+          "usdc": "20000.0",
+          "toPerp": false
+        }
+      },
+      {
+        "time": 1732865102885,
+        "hash": "0xe597d0bc04b2bf46f0d40417fb602e01d4000928df52dcf84fa9546c8c3fe4df",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "HYPE",
+          "amount": "22269.87"
+        }
+      },
+      {
+        "time": 1732865311306,
+        "hash": "0xf4cefbd30efe802f87730417fb67dc016c00e73f71442a949c301529d0c9c12a",
+        "delta": {
+          "type": "accountClassTransfer",
+          "usdc": "250000.0",
+          "toPerp": false
+        }
+      },
+      {
+        "time": 1732865544590,
+        "hash": "0xff164aa58912940914c50417fb716f01ec009c34e3f0affe2aa7d455c0c0b85b",
+        "delta": {
+          "type": "accountClassTransfer",
+          "usdc": "997093.65",
+          "toPerp": false
+        }
+      },
+      {
+        "time": 1732866861477,
+        "hash": "0x3aba90ea963c02ae64e21487296435122a297a643d1ca0cd0cebb59b04e381d7",
+        "delta": {
+          "type": "deposit",
+          "usdc": "1206771.8600000001"
+        }
+      },
+      {
+        "time": 1732870357484,
+        "hash": "0xee1945074b6e6db406c20417fc3b2f018500d4c8d9d03fd7cd8e3be3b10b51b3",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "WOW",
+          "amount": "4506.47921"
+        }
+      },
+      {
+        "time": 1732884676439,
+        "hash": "0xcaa3e83993a839ad35930417fee852017d006f441811d30ede3afb8f2a585883",
+        "delta": {
+          "type": "spotTransfer",
+          "token": "USDC",
+          "amount": "10.0",
+          "usdcValue": "10.0",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x81fc87c1bb48a4b146043aaff3c5bfef0efa6997",
+          "fee": "1.0",
+          "nativeTokenFee": "0.0",
+          "nonce": null,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1732885162958,
+        "hash": "0x596c5e5643c4f7e11c150417ff064f01a600de033593d5cbd680310036b6d0a8",
+        "delta": {
+          "type": "spotTransfer",
+          "token": "USDC",
+          "amount": "0.69340113",
+          "usdcValue": "0.693401",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x501a76325a353a4249740ada1d4bce46dbdd67d6",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": null,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1732885711053,
+        "hash": "0xdb2a8725627c8f0855580417ff2803019000fc01cc6826d1397c0319f961d951",
+        "delta": {
+          "type": "accountClassTransfer",
+          "usdc": "200000.0",
+          "toPerp": false
+        }
+      },
+      {
+        "time": 1732908286448,
+        "hash": "0x8fd66982ec2abb594b57041804965501500057d105493153e682bdd1df4f75db",
+        "delta": {
+          "type": "accountClassTransfer",
+          "usdc": "700000.0",
+          "toPerp": false
+        }
+      },
+      {
+        "time": 1733020883829,
+        "hash": "0xee97c013122bb9ea917504181fb9ac02013d00eb7d95b0aadeec06f304d2dcaf",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "MEOW",
+          "amount": "55633.815217"
+        }
+      },
+      {
+        "time": 1733034784325,
+        "hash": "0xcc96062e54105a8a27ef041823112601cb0049da812399045348688beeab1040",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "NEIRO",
+          "amount": "66890.142277"
+        }
+      },
+      {
+        "time": 1733066300492,
+        "hash": "0xe614ab1cb91c996ff3ac04182aa63001f300e8ca8ce7e8cd309dece0b6cad171",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "PEAR",
+          "amount": "84928.71435"
+        }
+      },
+      {
+        "time": 1733128431365,
+        "hash": "0xc86fbffc4a090e4c21fcb74feb1ef47601ab51b299a2651bef724ac807145bae",
+        "delta": {
+          "type": "deposit",
+          "usdc": "1999999.8200000001"
+        }
+      },
+      {
+        "time": 1733128552251,
+        "hash": "0x702ca6ad78500aa79ef70418399d5101a30046510f8c786e0d54229a83521d17",
+        "delta": {
+          "type": "accountClassTransfer",
+          "usdc": "2000000.0",
+          "toPerp": false
+        }
+      },
+      {
+        "time": 1733129433655,
+        "hash": "0xa6480a85dbac80f81e99ba80f9057a09f23738a8fb9ebc6be8d6ef2650bcface",
+        "delta": {
+          "type": "deposit",
+          "usdc": "1934370.8100000001"
+        }
+      },
+      {
+        "time": 1733129473112,
+        "hash": "0x3bec77ab3d909cf6fe37041839d63b01db00629631d9514642d11733b38784c9",
+        "delta": {
+          "type": "accountClassTransfer",
+          "usdc": "2000000.0",
+          "toPerp": false
+        }
+      },
+      {
+        "time": 1733238002403,
+        "hash": "0xb7d2abda86cc83ac4b2f041853e9b60202480053091e7c024d39c65aeedf1306",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "MUNCH",
+          "amount": "93592.98925"
+        }
+      },
+      {
+        "time": 1733239916969,
+        "hash": "0xadda42a2332d6f95a4010418545f8402010f00155560d69503d1a3595adef8b4",
+        "delta": {
+          "type": "spotTransfer",
+          "token": "USDC",
+          "amount": "1000.0",
+          "usdcValue": "1000.0",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0xb06aaa8d7cd00e5d57b9c28d78267a1211677018",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": null,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1733239933254,
+        "hash": "0x6432a31282f3e346070e0418546082020172009c40dd7f18b21ae5334339e1d7",
+        "delta": {
+          "type": "subAccountTransfer",
+          "usdc": "1000.0",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0xb06aaa8d7cd00e5d57b9c28d78267a1211677018"
+        }
+      },
+      {
+        "time": 1733250210787,
+        "hash": "0xb2a05510adb30e371686041856d927016e00d696469119a5ff695326e7515dd4",
+        "delta": {
+          "type": "subAccountTransfer",
+          "usdc": "2000.0",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0xb06aaa8d7cd00e5d57b9c28d78267a1211677018"
+        }
+      },
+      {
+        "time": 1733313887955,
+        "hash": "0x71e7fef118fbff4f997e0418662f05019f00aca3a5e3c90e979a2900b4c5b0f2",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "BERA",
+          "amount": "4684.397719"
+        }
+      },
+      {
+        "time": 1733390174621,
+        "hash": "0x213299a246aebb21af8f9c754822ba41bfc2d43e14db8113c037a440506827bc",
+        "delta": {
+          "type": "deposit",
+          "usdc": "3690450.7999999998"
+        }
+      },
+      {
+        "time": 1733390250522,
+        "hash": "0xc7dc59b663dfc31490eb04187870d7018b003f5e9324778a8b001983ade65035",
+        "delta": {
+          "type": "accountClassTransfer",
+          "usdc": "1000000.0",
+          "toPerp": false
+        }
+      },
+      {
+        "time": 1733400196415,
+        "hash": "0x59c5a619d8a3a218854204187ad3d701e700587a0fea2d209aa4f1d5c169935f",
+        "delta": {
+          "type": "accountClassTransfer",
+          "usdc": "1500000.0",
+          "toPerp": false
+        }
+      },
+      {
+        "time": 1734028148012,
+        "hash": "0xb574d16982685f4121fa041911d0bc013e00f7182dfc1de4c82fd433ca52af0c",
+        "delta": {
+          "type": "accountClassTransfer",
+          "usdc": "200000.0",
+          "toPerp": false
+        }
+      },
+      {
+        "time": 1734356661157,
+        "hash": "0x4a951a88878d5a627ae7041960ceb701a200f2a57689e24ceae0471bbf6c05d0",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "VAULT",
+          "amount": "989.58658534"
+        }
+      },
+      {
+        "time": 1734955531179,
+        "hash": "0xfac9147f7ea9715e4e980419db6814019300ba43f8198df21e6ba6790091a941",
+        "delta": {
+          "type": "spotTransfer",
+          "token": "HYPE",
+          "amount": "1.0",
+          "usdcValue": "26.962",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x9b0f1ed36c3fcecbd8f534643c8254b5f396a8a4",
+          "fee": "1.0",
+          "nativeTokenFee": "0.0",
+          "nonce": null,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1734955900562,
+        "hash": "0xe06067ad7a1c38e2a7c70419db77f402013300147c785ba03dc3bb70b7fd78f8",
+        "delta": {
+          "type": "spotTransfer",
+          "token": "HYPE",
+          "amount": "100000.0",
+          "usdcValue": "2695000.0",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x9b0f1ed36c3fcecbd8f534643c8254b5f396a8a4",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": null,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1736443257221,
+        "hash": "0xf224eadfcb6268227714041b0ebaaf01a000190886a1e27edfa93754a5f34eae",
+        "delta": {
+          "type": "spotTransfer",
+          "token": "BUBZ",
+          "amount": "0.01",
+          "usdcValue": "0.003032",
+          "user": "0x0ef5cbf621f37e75cfa17ecfb29dc836aa95eba0",
+          "destination": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": null,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1736803233161,
+        "hash": "0x4760dadb287d157fa3b4041b644bb902012700ee20f91e5c3d5af78712f08faa",
+        "delta": {
+          "type": "spotTransfer",
+          "token": "LAUNCH",
+          "amount": "1.0",
+          "usdcValue": "0.25959",
+          "user": "0x97634ac52d5bf7620aff17be184d87a2e8659104",
+          "destination": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": null,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1736985301272,
+        "hash": "0xfc2b736e9d4416fc75f0041b8e64dc0201b300dfefa4a54d126e8729f782c552",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "STAR",
+          "amount": "8048.27854982"
+        }
+      },
+      {
+        "time": 1737068825141,
+        "hash": "0x54d2532f913341bd63c6041ba2785701ca00a59c84a4884493c9e50736685a5c",
+        "delta": {
+          "type": "spotTransfer",
+          "token": "SENT",
+          "amount": "1975.0",
+          "usdcValue": "1975.0",
+          "user": "0x6dc420ebda65bd5f5c1dbb9a275d221fed4d0883",
+          "destination": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": null,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1740072155159,
+        "hash": "0x0d7dfef2f67d83997b4e041e228f380201f00012d311a4aa93fb3d381967cfd6",
+        "delta": {
+          "type": "spotTransfer",
+          "token": "HYPE",
+          "amount": "1.0",
+          "usdcValue": "24.404",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x2222222222222222222222222222222222222222",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": null,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1750529192314,
+        "hash": "0xaf43fc3b8d5e0e7b9cef0425f7006202036d003aa82e4a7a05cd6d0ea4891d99",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "LICKO",
+          "amount": "170.64380332"
+        }
+      },
+      {
+        "time": 1752258707164,
+        "hash": "0x7670a7ef1e47bbe8397e04274bf64801d200ca6a4934578937cfffea9e002555",
+        "delta": {
+          "type": "vaultDistribution",
+          "vault": "0x1962905b0a2d0ce7907ae1a0d17f3e4a1f63dfb7",
+          "usdc": "112.715332"
+        }
+      },
+      {
+        "time": 1752883096528,
+        "hash": "0xcce85bbdc1e323c1fb340427c69132012a005f4b5fb2ff1cf1903879ec9400a6",
+        "delta": {
+          "type": "spotTransfer",
+          "token": "LATINA",
+          "amount": "18334.3689",
+          "usdcValue": "0.0",
+          "user": "0x9d2e6b40c700af564d5ebba7ab91045eb664d52c",
+          "destination": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": 1752882654197,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1753521984264,
+        "hash": "0x31eeab2870b32998c4b236f94f14e2ca7343283cf39330b6c4eb0e7ab0b517a2",
+        "delta": {
+          "type": "withdraw",
+          "usdc": "499999.0",
+          "nonce": 1753521699371000,
+          "fee": "1.0"
+        }
+      },
+      {
+        "time": 1755861405709,
+        "hash": "0xc65411d1314861b646f9042a07aa9b015f00b5050b922e1fad90cef49593ccd0",
+        "delta": {
+          "type": "accountClassTransfer",
+          "usdc": "100000.0",
+          "toPerp": true
+        }
+      },
+      {
+        "time": 1755893712001,
+        "hash": "0x135dd9f4c05842f8a4ea042a0da9d6018000e86594b4b6022714761640cdd3f8",
+        "delta": {
+          "type": "accountClassTransfer",
+          "usdc": "1000000.0",
+          "toPerp": true
+        }
+      },
+      {
+        "time": 1756034058472,
+        "hash": "0x7ed6be4fbfb7c7078050042a290a6202012100355abae5d9229f69a27ebba0f2",
+        "delta": {
+          "type": "accountClassTransfer",
+          "usdc": "2251788.4199999999",
+          "toPerp": true
+        }
+      },
+      {
+        "time": 1756034460449,
+        "hash": "0x7c43e361f47132aa9e5cacd14aff59ad03de663ba385c39dbbe8b0c37988aa65",
+        "delta": {
+          "type": "withdraw",
+          "usdc": "2249999.0",
+          "nonce": 1756034137303000,
+          "fee": "1.0"
+        }
+      },
+      {
+        "time": 1757941898644,
+        "hash": "0xa1e396f43210e9d2a35d042b97856802039900d9cd1408a445ac4246f114c3bd",
+        "delta": {
+          "type": "accountClassTransfer",
+          "usdc": "8689949.5299999993",
+          "toPerp": true
+        }
+      },
+      {
+        "time": 1763828366009,
+        "hash": "0x338b618b06521e0a3505042ffb1a7f0203ca0070a1553cdcd7540cddc555f7f4",
+        "delta": {
+          "type": "spotTransfer",
+          "token": "HYPE",
+          "amount": "0.0001",
+          "usdcValue": "0.003174",
+          "user": "0xcf834c72b6ecdcbbb12c72e39ce0a32570ef8caf",
+          "destination": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": 1763828365652,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1771061971442,
+        "hash": "0xea4ae50376078f6f4ddf1fc3c40e862597cbc1c7c631f3b16acc381c474435b7",
+        "delta": {
+          "type": "withdraw",
+          "usdc": "1999999.0",
+          "nonce": 1771061682283000,
+          "fee": "1.0"
+        }
+      },
+      {
+        "time": 1771063134333,
+        "hash": "0x1b29e37662278d18518e669ca229bfe64bff362edfa39342a886e7e3f603fc34",
+        "delta": {
+          "type": "withdraw",
+          "usdc": "2856112.0",
+          "nonce": 1771062835666000,
+          "fee": "1.0"
+        }
+      },
+      {
+        "time": 1771245803306,
+        "hash": "0xfd935684e6e75551c1e022725bfda2cb8a234a155e87b75dfd0db6ba535f40ae",
+        "delta": {
+          "type": "withdraw",
+          "usdc": "3999999.0",
+          "nonce": 1771245521861000,
+          "fee": "1.0"
+        }
+      },
+      {
+        "time": 1771328890667,
+        "hash": "0x0f6a6664e3b4d2d78183365f086f37e34e74b73518b67cade1e9ee13fdc83d6e",
+        "delta": {
+          "type": "withdraw",
+          "usdc": "1499999.0",
+          "nonce": 1771328586245000,
+          "fee": "1.0"
+        }
+      },
+      {
+        "time": 1772999891336,
+        "hash": "0x6a8aab69311f51f56c040436b0792a0202bf004ecc1270c70e5356bbf0132be0",
+        "delta": {
+          "type": "send",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "sourceDex": "spot",
+          "destinationDex": "",
+          "token": "USDC",
+          "amount": "3736833.0899999999",
+          "usdcValue": "3736833.0899999999",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": 1772999860938,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1773000241078,
+        "hash": "0x0500a10f134c26566d83e2081fb77714f0b18b284989b4ba6ee427a8cd31e678",
+        "delta": {
+          "type": "withdraw",
+          "usdc": "8236832.1092800004",
+          "nonce": 1772999969822000,
+          "fee": "1.0"
+        }
+      },
+      {
+        "time": 1773389100241,
+        "hash": "0xc0ef604ddafadba5c2690436f8006402076b003375fdfa7764b80ba099feb590",
+        "delta": {
+          "type": "send",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "sourceDex": "spot",
+          "destinationDex": "",
+          "token": "USDC",
+          "amount": "2531092.6000000001",
+          "usdcValue": "2531092.6000000001",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": 1773389056438,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1773389360371,
+        "hash": "0xfa695b310836265146cc8a03a1d63ad910cc374b4b97faf5e87a913a4a3541f6",
+        "delta": {
+          "type": "withdraw",
+          "usdc": "2531091.6000000001",
+          "nonce": 1773389109851000,
+          "fee": "1.0"
+        }
+      },
+      {
+        "time": 1774251913983,
+        "hash": "0x58d5ed7b395eff4c5a4f043796433b0209ce0060d4521e1efc9e98cdf852d936",
+        "delta": {
+          "type": "send",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "sourceDex": "spot",
+          "destinationDex": "",
+          "token": "USDC",
+          "amount": "1000000.0",
+          "usdcValue": "1000000.0",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": 1774251893129,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1774413965059,
+        "hash": "0x4448c710ba8d98e845c20437b3d21902058300f65580b7bae8117263798172d2",
+        "delta": {
+          "type": "send",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "sourceDex": "spot",
+          "destinationDex": "",
+          "token": "USDC",
+          "amount": "7068328.2199999997",
+          "usdcValue": "7068328.2199999997",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": 1774413902643,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1775630896943,
+        "hash": "0xeafd9939df75cef43160733509ecc7a3dcaa22c23d57e84b07b7e3f65116f5e7",
+        "delta": {
+          "type": "withdraw",
+          "usdc": "2399999.0",
+          "nonce": 1775630609334000,
+          "fee": "1.0"
+        }
+      },
+      {
+        "time": 1776185871021,
+        "hash": "0x3620a4acbed40ae7379a043924012602030f009259d729b9d9e94fff7dd7e4d1",
+        "delta": {
+          "type": "send",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0xb06aaa8d7cd00e5d57b9c28d78267a1211677018",
+          "sourceDex": "",
+          "destinationDex": "",
+          "token": "USDC",
+          "amount": "1000.0",
+          "usdcValue": "1000.0",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": 1776185809634,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1776185979112,
+        "hash": "0xd0a256dae7f43a7ad21c04392407460202d100c082f7594c746b022da6f81465",
+        "delta": {
+          "type": "send",
+          "user": "0xb06aaa8d7cd00e5d57b9c28d78267a1211677018",
+          "destination": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "sourceDex": "spot",
+          "destinationDex": "spot",
+          "token": "USDC",
+          "amount": "2484.3733958",
+          "usdcValue": "2484.373395",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": 1776185947505,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1776186016821,
+        "hash": "0xb2bd293830f094bab436043924096102041a001dcbf3b38c5685d48aeff46ea5",
+        "delta": {
+          "type": "send",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x141149eec55c62612f66d01e36636b1393f0d745",
+          "sourceDex": "",
+          "destinationDex": "",
+          "token": "USDC",
+          "amount": "1000.0",
+          "usdcValue": "1000.0",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": 1776185990533,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1781173098447,
+        "hash": "0x79cdf81b129fbb4e7b47043d77d3940203050000ad92da201d96a36dd1939539",
+        "delta": {
+          "type": "send",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x2000000000000000000000000000000000000000",
+          "sourceDex": "spot",
+          "destinationDex": "spot",
+          "token": "USDC",
+          "amount": "3500000.0",
+          "usdcValue": "3500000.0",
+          "fee": "0.0",
+          "nativeTokenFee": "0.00002018",
+          "nonce": 1781173076466,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1781374462044,
+        "hash": "0x76ad471c4f1d0f4e7827043da4cd7d01c0005f01ea102e201a75f26f0e10e939",
+        "delta": {
+          "type": "spotGenesis",
+          "token": "MAX",
+          "amount": "0.0"
+        }
+      },
+      {
+        "time": 1781374801352,
+        "hash": "0xaaaa7257d1c2f09fac24043da4e0e502041b003d6cc60f714e731daa90c6ca8a",
+        "delta": {
+          "type": "spotTransfer",
+          "token": "MAX",
+          "amount": "4338318375.9955997467",
+          "usdcValue": "0.0",
+          "user": "0x207700bd207df757825f9193ef9c648c1c65e06a",
+          "destination": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "fee": "0.0",
+          "nativeTokenFee": "0.0",
+          "nonce": 1781374800860,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1783413770106,
+        "hash": "0x7aa4a7858f613da87c1e043f65ae360202b0006b2a645c7a1e6d52d84e651793",
+        "delta": {
+          "type": "send",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x2000000000000000000000000000000000000000",
+          "sourceDex": "spot",
+          "destinationDex": "spot",
+          "token": "USDC",
+          "amount": "5000000.0",
+          "usdcValue": "5000000.0",
+          "fee": "0.0",
+          "nativeTokenFee": "0.00004586",
+          "nonce": 1783413733421,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1783506984692,
+        "hash": "0xc34ced6b8175ade7c4c6043f79aa5c02023b00511c78ccb9671598be407987d2",
+        "delta": {
+          "type": "send",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x2000000000000000000000000000000000000000",
+          "sourceDex": "spot",
+          "destinationDex": "spot",
+          "token": "USDC",
+          "amount": "4000000.0",
+          "usdcValue": "4000000.0",
+          "fee": "0.0",
+          "nativeTokenFee": "0.00004",
+          "nonce": 1783506938540,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1791572372541,
+        "hash": "0xf0d2b70fd446818cf24c0446339a3202014200f56f49a05f949b6262934a5b77",
+        "delta": {
+          "type": "send",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x2000000000000000000000000000000000000000",
+          "sourceDex": "spot",
+          "destinationDex": "spot",
+          "token": "USDC",
+          "amount": "1000000.0",
+          "usdcValue": "1000000.0",
+          "fee": "0.0",
+          "nativeTokenFee": "0.00002",
+          "nonce": 1791572306812,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1792755301070,
+        "hash": "0xaf9e963160cea607b11804472f4df102044f0016fbc1c4d9536741841fc27ff2",
+        "delta": {
+          "type": "send",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x2000000000000000000000000000000000000000",
+          "sourceDex": "spot",
+          "destinationDex": "spot",
+          "token": "USDC",
+          "amount": "1800000.0",
+          "usdcValue": "1800000.0",
+          "fee": "0.0",
+          "nativeTokenFee": "0.00002",
+          "nonce": 1792755263839,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1793601444176,
+        "hash": "0xcdbcc058103f4ee1cf360447e389ce02094d003dab326db371856baacf3328cc",
+        "delta": {
+          "type": "vaultWithdraw",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "requestedUsd": "1584409.7261920001",
+          "commission": "0.0",
+          "closingCost": "0.0",
+          "basis": "993776.853131",
+          "netWithdrawnUsd": "1584409.7261920001"
+        }
+      },
+      {
+        "time": 1794694444874,
+        "hash": "0x145f02b020b3a33e15d80448cdebd3020cbc0095bbb6c210b827ae02dfb77d28",
+        "delta": {
+          "type": "send",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x2000000000000000000000000000000000000000",
+          "sourceDex": "spot",
+          "destinationDex": "spot",
+          "token": "USDC",
+          "amount": "2000000.0",
+          "usdcValue": "2000000.0",
+          "fee": "0.0",
+          "nativeTokenFee": "0.00141258",
+          "nonce": 1794694402207,
+          "feeToken": ""
+        }
+      },
+      {
+        "time": 1796800353732,
+        "hash": "0xc097fd773f775021c211044a913773020768005cda7a6ef36460a8c9fe7b2a0c",
+        "delta": {
+          "type": "send",
+          "user": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+          "destination": "0x2000000000000000000000000000000000000000",
+          "sourceDex": "spot",
+          "destinationDex": "spot",
+          "token": "USDC",
+          "amount": "3000000.0",
+          "usdcValue": "3000000.0",
+          "fee": "0.0",
+          "nativeTokenFee": "0.00002",
+          "nonce": 1796800312233,
+          "feeToken": ""
+        }
+      }
+    ],
+    "meta": {
+      "pages": 1,
+      "n_rows": 118,
+      "start_ms": 0,
+      "end_ms": 1798620450106,
+      "first_time": 1712407404416,
+      "last_time": 1796800353732,
+      "hit_hard_cap": false,
+      "stalled": false,
+      "page_size": 500
+    }
+  }
+}

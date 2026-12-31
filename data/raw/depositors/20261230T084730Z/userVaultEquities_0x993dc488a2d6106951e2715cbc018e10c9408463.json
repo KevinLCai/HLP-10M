@@ -1,0 +1,9 @@
+{
+  "pulled_at_utc": "2026-12-30T08:56:33Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "userVaultEquities",
+    "user": "0x993dc488a2d6106951e2715cbc018e10c9408463"
+  },
+  "response": []
+}

@@ -1,0 +1,15 @@
+{
+  "pulled_at_utc": "2026-12-30T08:53:33Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "userVaultEquities",
+    "user": "0x7c09988f53652b31955bb988de56786b24ef44be"
+  },
+  "response": [
+    {
+      "vaultAddress": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+      "equity": "663606.646638",
+      "lockedUntilTimestamp": 1771537257775
+    }
+  ]
+}

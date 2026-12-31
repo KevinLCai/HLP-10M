@@ -1,0 +1,27 @@
+{
+  "pulled_at_utc": "2026-12-30T08:50:37Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "borrowLendUserState",
+    "user": "0x2ef71b1abe1664c829d09adc9c1edc7ee6f4f927"
+  },
+  "response": {
+    "tokenToState": [
+      [
+        0,
+        {
+          "borrow": {
+            "basis": "0.0",
+            "value": "0.0"
+          },
+          "supply": {
+            "basis": "8830.0",
+            "value": "8830.42676286"
+          }
+        }
+      ]
+    ],
+    "health": "healthy",
+    "healthFactor": null
+  }
+}

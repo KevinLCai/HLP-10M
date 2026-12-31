@@ -1,0 +1,66 @@
+{
+  "pulled_at_utc": "2026-12-30T08:49:40Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "borrowLendUserState",
+    "user": "0x34198f98b7266ba4ff35485dbb34df379a438a8a"
+  },
+  "response": {
+    "tokenToState": [
+      [
+        0,
+        {
+          "borrow": {
+            "basis": "0.0",
+            "value": "0.0"
+          },
+          "supply": {
+            "basis": "79217.24277679",
+            "value": "79836.04998875"
+          }
+        }
+      ],
+      [
+        150,
+        {
+          "borrow": {
+            "basis": "0.0",
+            "value": "0.0"
+          },
+          "supply": {
+            "basis": "6419.9288405",
+            "value": "6419.9288405"
+          }
+        }
+      ],
+      [
+        197,
+        {
+          "borrow": {
+            "basis": "0.0",
+            "value": "0.0"
+          },
+          "supply": {
+            "basis": "4.5648790466",
+            "value": "4.5648790466"
+          }
+        }
+      ],
+      [
+        268,
+        {
+          "borrow": {
+            "basis": "0.0",
+            "value": "0.0"
+          },
+          "supply": {
+            "basis": "7132.23480121",
+            "value": "7178.34007208"
+          }
+        }
+      ]
+    ],
+    "health": "healthy",
+    "healthFactor": null
+  }
+}

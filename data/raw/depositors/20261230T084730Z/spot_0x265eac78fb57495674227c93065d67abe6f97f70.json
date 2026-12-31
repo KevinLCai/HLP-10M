@@ -1,0 +1,156 @@
+{
+  "pulled_at_utc": "2026-12-30T08:50:46Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "spotClearinghouseState",
+    "user": "0x265eac78fb57495674227c93065d67abe6f97f70"
+  },
+  "response": {
+    "portfolioMarginEnabled": true,
+    "balances": [
+      {
+        "coin": "USDC",
+        "token": 0,
+        "total": "414446.73478916",
+        "hold": "145513.7280073",
+        "entryNtl": "0.0",
+        "spotHold": "170821.44825729",
+        "ltv": "0.0",
+        "supplied": "244034.51618689"
+      },
+      {
+        "coin": "HPL",
+        "token": 120,
+        "total": "0.34971388",
+        "hold": "0.0",
+        "entryNtl": "0.00000349"
+      },
+      {
+        "coin": "HYPE",
+        "token": 150,
+        "total": "599.76514984",
+        "hold": "0.0",
+        "entryNtl": "0.0",
+        "ltv": "0.65",
+        "supplied": "599.76514984"
+      },
+      {
+        "coin": "HAR",
+        "token": 205,
+        "total": "1.43543648",
+        "hold": "0.0",
+        "entryNtl": "0.00001435"
+      },
+      {
+        "coin": "LATINA",
+        "token": 223,
+        "total": "0.1813",
+        "hold": "0.0",
+        "entryNtl": "0.00055459"
+      },
+      {
+        "coin": "USOL",
+        "token": 254,
+        "total": "0.01858759",
+        "hold": "0.0",
+        "entryNtl": "2.74008683"
+      },
+      {
+        "coin": "USDT0",
+        "token": 268,
+        "total": "0.0",
+        "hold": "-25334.32128734",
+        "entryNtl": "0.0",
+        "spotHold": "0.0",
+        "ltv": "0.0"
+      },
+      {
+        "coin": "UFART",
+        "token": 269,
+        "total": "2.234218",
+        "hold": "0.0",
+        "entryNtl": "2.49367742"
+      },
+      {
+        "coin": "UPUMP",
+        "token": 299,
+        "total": "38.101536",
+        "hold": "0.0",
+        "entryNtl": "0.15463287"
+      },
+      {
+        "coin": "LICKO",
+        "token": 307,
+        "total": "1220.77537778",
+        "hold": "0.0",
+        "entryNtl": "0.00732465"
+      },
+      {
+        "coin": "USDH",
+        "token": 360,
+        "total": "1.04714766",
+        "hold": "0.0",
+        "entryNtl": "1.04714766",
+        "ltv": "0.0",
+        "supplied": "1.04714766"
+      },
+      {
+        "coin": "UPHL",
+        "token": 364,
+        "total": "60.03611648",
+        "hold": "0.0",
+        "entryNtl": "2.58502173"
+      },
+      {
+        "coin": "MAX",
+        "token": 734,
+        "total": "3005.9502",
+        "hold": "0.0",
+        "entryNtl": "0.00721428"
+      }
+    ],
+    "portfolioMarginRatio": "0.1338821798",
+    "tokenToPortfolioBorrowRatio": [
+      [
+        0,
+        "0.0"
+      ],
+      [
+        268,
+        "0.0"
+      ],
+      [
+        360,
+        "0.0"
+      ]
+    ],
+    "tokenToPortfolioSupplyRatio": [
+      [
+        150,
+        "0.0005997651"
+      ]
+    ],
+    "tokenToAvailableAfterMaintenance": [
+      [
+        0,
+        "386780.56519818"
+      ],
+      [
+        150,
+        "599.76514984"
+      ],
+      [
+        197,
+        "0.0"
+      ],
+      [
+        268,
+        "32155.10009609"
+      ],
+      [
+        360,
+        "1.04714766"
+      ]
+    ]
+  }
+}

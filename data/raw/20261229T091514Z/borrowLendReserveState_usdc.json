@@ -1,0 +1,18 @@
+{
+  "pulled_at_utc": "2026-12-29T09:15:34Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "borrowLendReserveState",
+    "token": 0
+  },
+  "response": {
+    "borrowYearlyRate": "0.05",
+    "supplyYearlyRate": "0.0289953687",
+    "balance": "217474247.1769990325",
+    "utilization": "0.6443415263",
+    "oraclePx": "1.0",
+    "ltv": "0.0",
+    "totalSupplied": "611468857.0015721321",
+    "totalBorrowed": "393994776.5862984657"
+  }
+}

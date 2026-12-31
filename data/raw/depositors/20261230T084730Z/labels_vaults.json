@@ -1,0 +1,13 @@
+{
+  "pulled_at_utc": "2026-12-30T08:56:46Z",
+  "source": "https://stats-data.hyperliquid.xyz/Mainnet/vaults",
+  "request": {
+    "method": "GET",
+    "url": "https://stats-data.hyperliquid.xyz/Mainnet/vaults",
+    "note": "filtered to the wallets in this pull"
+  },
+  "response": {
+    "rows_in_source": 9482,
+    "rows": []
+  }
+}

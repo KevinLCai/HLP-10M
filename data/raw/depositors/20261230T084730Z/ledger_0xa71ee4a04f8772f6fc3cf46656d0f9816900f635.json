@@ -1,0 +1,144 @@
+{
+  "pulled_at_utc": "2026-12-30T08:54:36Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "userNonFundingLedgerUpdates",
+    "user": "0xa71ee4a04f8772f6fc3cf46656d0f9816900f635",
+    "startTime": 0,
+    "endTime": 1798620450106
+  },
+  "response": {
+    "rows": [
+      {
+        "time": 1769975443073,
+        "hash": "0x2e7b51471a298665dfde485efd39f4beb8864b67d521eb067e843eddc039d2bf",
+        "delta": {
+          "type": "deposit",
+          "usdc": "9974.96"
+        }
+      },
+      {
+        "time": 1769975729983,
+        "hash": "0x461554a98067fa4c478f04347d2b55020465008f1b6b191ee9ddfffc3f6bd436",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "9974.96"
+        }
+      },
+      {
+        "time": 1769976320954,
+        "hash": "0x4f35f8c9dafa9e9b81179ac93b3ae6c3357cb0bd9024b52e411038a362d45afc",
+        "delta": {
+          "type": "deposit",
+          "usdc": "9999.94"
+        }
+      },
+      {
+        "time": 1769976335570,
+        "hash": "0x1c474a275f1700801dc104347d48a6020233000cfa1a1f52c00ff57a1e1ada6a",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "9999.94"
+        }
+      },
+      {
+        "time": 1769976561366,
+        "hash": "0x70a65e4dbe07bb3d36fa74e3e8107b82c348f24d4225e9196240b92373176f4e",
+        "delta": {
+          "type": "deposit",
+          "usdc": "79999.59"
+        }
+      },
+      {
+        "time": 1769976573743,
+        "hash": "0xb6ca3c9167476c9eb84304347d545f0208510077024a8b705a92e7e4264b4689",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "79999.59"
+        }
+      },
+      {
+        "time": 1769976867115,
+        "hash": "0x81d52bd6114fd2ba4a128d4ff3a8fb2c092a3c6ab7e79b41c514373393af755b",
+        "delta": {
+          "type": "deposit",
+          "usdc": "99999.49"
+        }
+      },
+      {
+        "time": 1769976885164,
+        "hash": "0x1fb1ad34d0155212212b04347d63a8020139001a6b1870e4c37a58878f192bfc",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "99999.49"
+        }
+      },
+      {
+        "time": 1771880881513,
+        "hash": "0xf6f7e3f79567084d832c4951be6567b2711f6097aefd7a1daceebdd86cf1ef6b",
+        "delta": {
+          "type": "deposit",
+          "usdc": "100.0"
+        }
+      },
+      {
+        "time": 1771880939685,
+        "hash": "0x2da8c2547c37aacb2f220435e05a2b02017c003a173ac99dd1716da73b3b84b5",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "100.0"
+        }
+      },
+      {
+        "time": 1771881070770,
+        "hash": "0x06fdc08ad649680326bb438a289965f0cb4b0a3bb9d419bb8c7111a44769a451",
+        "delta": {
+          "type": "deposit",
+          "usdc": "2429.1"
+        }
+      },
+      {
+        "time": 1771881087949,
+        "hash": "0xdfb09d4ba090a344e12a0435e061930202aa00313b93c2168379489e5f947d2f",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "2429.1"
+        }
+      },
+      {
+        "time": 1771881183045,
+        "hash": "0xdb73671dce46ce7b1d756a6f35d3d3b306139a714f153aaa70f7a5bfa8f7a997",
+        "delta": {
+          "type": "deposit",
+          "usdc": "180000.0"
+        }
+      },
+      {
+        "time": 1771881192032,
+        "hash": "0x933a41d2537300a094b30435e066c802013f00b7ee761f723702ed251276da8b",
+        "delta": {
+          "type": "vaultDeposit",
+          "vault": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+          "usdc": "180000.0"
+        }
+      }
+    ],
+    "meta": {
+      "pages": 1,
+      "n_rows": 14,
+      "start_ms": 0,
+      "end_ms": 1798620450106,
+      "first_time": 1769975443073,
+      "last_time": 1771881192032,
+      "hit_hard_cap": false,
+      "stalled": false,
+      "page_size": 500
+    }
+  }
+}

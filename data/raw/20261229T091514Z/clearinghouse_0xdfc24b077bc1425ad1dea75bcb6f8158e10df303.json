@@ -1,0 +1,26 @@
+{
+  "pulled_at_utc": "2026-12-29T09:15:20Z",
+  "source": "https://api.hyperliquid.xyz/info",
+  "request": {
+    "type": "clearinghouseState",
+    "user": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303"
+  },
+  "response": {
+    "marginSummary": {
+      "accountValue": "7607437.4058849998",
+      "totalNtlPos": "0.0",
+      "totalRawUsd": "7607437.4058849998",
+      "totalMarginUsed": "477.867397"
+    },
+    "crossMarginSummary": {
+      "accountValue": "7606959.5384879997",
+      "totalNtlPos": "0.0",
+      "totalRawUsd": "7606959.5384879997",
+      "totalMarginUsed": "0.0"
+    },
+    "crossMaintenanceMarginUsed": "0.0",
+    "withdrawable": "7606959.5384879997",
+    "assetPositions": [],
+    "time": 1798535720145
+  }
+}
